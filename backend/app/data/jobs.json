@@ -1,0 +1,3908 @@
+[
+    {
+        "external_id": "SAMPLE-0001",
+        "company": "QuantumLeaf Sample Innovations 001",
+        "title": "Software Engineer",
+        "description": "This is a synthetic sample listing for a Software Engineer role in the Software Engineering domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Data Structures, C++, Java. Additional preferred skills include Docker. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Data Structures",
+            "C++",
+            "Java"
+        ],
+        "preferred_skills": [
+            "Docker"
+        ],
+        "location": "Hyderabad",
+        "work_mode": "On-site",
+        "salary_min": 500000,
+        "salary_max": 1100000
+    },
+    {
+        "external_id": "SAMPLE-0002",
+        "company": "NextWave Sample Technologies 002",
+        "title": "Full Stack Developer",
+        "description": "This is a synthetic sample listing for a Full Stack Developer role in the Full Stack Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include React, JavaScript, HTML. Additional preferred skills include Redis. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "React",
+            "JavaScript",
+            "HTML"
+        ],
+        "preferred_skills": [
+            "Redis"
+        ],
+        "location": "Gurugram",
+        "work_mode": "Remote",
+        "salary_min": 700000,
+        "salary_max": 1300000
+    },
+    {
+        "external_id": "SAMPLE-0003",
+        "company": "Vertex Sample Technologies 003",
+        "title": "Junior AI Developer",
+        "description": "This is a synthetic sample listing for a Junior AI Developer role in the AI / ML Engineering domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Machine Learning, Pandas, Scikit-learn. Additional preferred skills include TensorFlow, PyTorch. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Machine Learning",
+            "Pandas",
+            "Scikit-learn"
+        ],
+        "preferred_skills": [
+            "TensorFlow",
+            "PyTorch"
+        ],
+        "location": "Hyderabad",
+        "work_mode": "Hybrid",
+        "salary_min": 900000,
+        "salary_max": 1100000
+    },
+    {
+        "external_id": "SAMPLE-0004",
+        "company": "CoreStack Sample Systems 004",
+        "title": "Business Intelligence Analyst",
+        "description": "This is a synthetic sample listing for a Business Intelligence Analyst role in the Data Engineering / Analytics domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Data Analysis, Pandas, Python, SQL. Additional preferred skills include Tableau. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Data Analysis",
+            "Pandas",
+            "Python",
+            "SQL"
+        ],
+        "preferred_skills": [
+            "Tableau"
+        ],
+        "location": "Chennai",
+        "work_mode": "On-site",
+        "salary_min": 500000,
+        "salary_max": 1100000
+    },
+    {
+        "external_id": "SAMPLE-0005",
+        "company": "CloudSpring Sample Software 005",
+        "title": "API Developer",
+        "description": "This is a synthetic sample listing for a API Developer role in the Backend Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include FastAPI, Python, SQL, PostgreSQL, REST APIs. Additional preferred skills include Redis. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "FastAPI",
+            "Python",
+            "SQL",
+            "PostgreSQL",
+            "REST APIs"
+        ],
+        "preferred_skills": [
+            "Redis"
+        ],
+        "location": "Chennai",
+        "work_mode": "Hybrid",
+        "salary_min": 500000,
+        "salary_max": 1000000
+    },
+    {
+        "external_id": "SAMPLE-0006",
+        "company": "NextWave Sample Technologies 006",
+        "title": "React Developer",
+        "description": "This is a synthetic sample listing for a React Developer role in the Frontend Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include HTML, JavaScript, TypeScript, CSS. Additional preferred skills include Next.js. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "HTML",
+            "JavaScript",
+            "TypeScript",
+            "CSS"
+        ],
+        "preferred_skills": [
+            "Next.js"
+        ],
+        "location": "Pune",
+        "work_mode": "Remote",
+        "salary_min": 600000,
+        "salary_max": 1200000
+    },
+    {
+        "external_id": "SAMPLE-0007",
+        "company": "Vertex Sample Technologies 007",
+        "title": "Infrastructure Engineer",
+        "description": "This is a synthetic sample listing for a Infrastructure Engineer role in the Cloud / DevOps domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include CI/CD, Docker, Git, AWS. Additional preferred skills include Kubernetes. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "CI/CD",
+            "Docker",
+            "Git",
+            "AWS"
+        ],
+        "preferred_skills": [
+            "Kubernetes"
+        ],
+        "location": "Gurugram",
+        "work_mode": "Hybrid",
+        "salary_min": 400000,
+        "salary_max": 800000
+    },
+    {
+        "external_id": "SAMPLE-0008",
+        "company": "BrightPath Sample Analytics 008",
+        "title": "Junior Software Engineer",
+        "description": "This is a synthetic sample listing for a Junior Software Engineer role in the Software Engineering domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Data Structures, C++, Java, Git, SQL. Additional preferred skills include REST APIs, Linux. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Data Structures",
+            "C++",
+            "Java",
+            "Git",
+            "SQL"
+        ],
+        "preferred_skills": [
+            "REST APIs",
+            "Linux"
+        ],
+        "location": "Mumbai",
+        "work_mode": "Remote",
+        "salary_min": 600000,
+        "salary_max": 1000000
+    },
+    {
+        "external_id": "SAMPLE-0009",
+        "company": "BlueOrbit Sample Labs 009",
+        "title": "Full Stack Engineer",
+        "description": "This is a synthetic sample listing for a Full Stack Engineer role in the Full Stack Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include MongoDB, Express, CSS, HTML, JavaScript. Additional preferred skills include TypeScript. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "MongoDB",
+            "Express",
+            "CSS",
+            "HTML",
+            "JavaScript"
+        ],
+        "preferred_skills": [
+            "TypeScript"
+        ],
+        "location": "Bengaluru",
+        "work_mode": "Remote",
+        "salary_min": 1100000,
+        "salary_max": 1300000
+    },
+    {
+        "external_id": "SAMPLE-0010",
+        "company": "CloudSpring Sample Software 010",
+        "title": "Machine Learning Engineer",
+        "description": "This is a synthetic sample listing for a Machine Learning Engineer role in the AI / ML Engineering domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Pandas, Python, Machine Learning, NumPy, Scikit-learn. Additional preferred skills include PyTorch, LLM. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Pandas",
+            "Python",
+            "Machine Learning",
+            "NumPy",
+            "Scikit-learn"
+        ],
+        "preferred_skills": [
+            "PyTorch",
+            "LLM"
+        ],
+        "location": "Chennai",
+        "work_mode": "On-site",
+        "salary_min": 500000,
+        "salary_max": 1100000
+    },
+    {
+        "external_id": "SAMPLE-0011",
+        "company": "CloudSpring Sample Software 011",
+        "title": "Data Analyst",
+        "description": "This is a synthetic sample listing for a Data Analyst role in the Data Engineering / Analytics domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Excel, SQL, Data Analysis, Python. Additional preferred skills include Apache Spark, Power BI. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Excel",
+            "SQL",
+            "Data Analysis",
+            "Python"
+        ],
+        "preferred_skills": [
+            "Apache Spark",
+            "Power BI"
+        ],
+        "location": "Pune",
+        "work_mode": "Remote",
+        "salary_min": 500000,
+        "salary_max": 900000
+    },
+    {
+        "external_id": "SAMPLE-0012",
+        "company": "NovaBridge Sample Solutions 012",
+        "title": "Python Backend Engineer",
+        "description": "This is a synthetic sample listing for a Python Backend Engineer role in the Backend Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include REST APIs, Python, PostgreSQL, FastAPI, SQL. Additional preferred skills include Redis. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "REST APIs",
+            "Python",
+            "PostgreSQL",
+            "FastAPI",
+            "SQL"
+        ],
+        "preferred_skills": [
+            "Redis"
+        ],
+        "location": "Pune",
+        "work_mode": "Remote",
+        "salary_min": 900000,
+        "salary_max": 1300000
+    },
+    {
+        "external_id": "SAMPLE-0013",
+        "company": "BrightPath Sample Analytics 013",
+        "title": "Frontend Developer",
+        "description": "This is a synthetic sample listing for a Frontend Developer role in the Frontend Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include CSS, React, HTML. Additional preferred skills include Tailwind CSS. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "CSS",
+            "React",
+            "HTML"
+        ],
+        "preferred_skills": [
+            "Tailwind CSS"
+        ],
+        "location": "Mumbai",
+        "work_mode": "Hybrid",
+        "salary_min": 1100000,
+        "salary_max": 1700000
+    },
+    {
+        "external_id": "SAMPLE-0014",
+        "company": "NovaBridge Sample Solutions 014",
+        "title": "Infrastructure Engineer",
+        "description": "This is a synthetic sample listing for a Infrastructure Engineer role in the Cloud / DevOps domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include CI/CD, Docker, Git. Additional preferred skills include Terraform, Jenkins. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "CI/CD",
+            "Docker",
+            "Git"
+        ],
+        "preferred_skills": [
+            "Terraform",
+            "Jenkins"
+        ],
+        "location": "Noida",
+        "work_mode": "Remote",
+        "salary_min": 1100000,
+        "salary_max": 1700000
+    },
+    {
+        "external_id": "SAMPLE-0015",
+        "company": "Northstar Sample Systems 015",
+        "title": "Junior Software Engineer",
+        "description": "This is a synthetic sample listing for a Junior Software Engineer role in the Software Engineering domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include C++, Python, Java. Additional preferred skills include Docker. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "C++",
+            "Python",
+            "Java"
+        ],
+        "preferred_skills": [
+            "Docker"
+        ],
+        "location": "Pune",
+        "work_mode": "Remote",
+        "salary_min": 500000,
+        "salary_max": 700000
+    },
+    {
+        "external_id": "SAMPLE-0016",
+        "company": "NovaBridge Sample Solutions 016",
+        "title": "Full Stack Engineer",
+        "description": "This is a synthetic sample listing for a Full Stack Engineer role in the Full Stack Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include MongoDB, JavaScript, Node.js. Additional preferred skills include TypeScript, Redis. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "MongoDB",
+            "JavaScript",
+            "Node.js"
+        ],
+        "preferred_skills": [
+            "TypeScript",
+            "Redis"
+        ],
+        "location": "Noida",
+        "work_mode": "Hybrid",
+        "salary_min": 1100000,
+        "salary_max": 1400000
+    },
+    {
+        "external_id": "SAMPLE-0017",
+        "company": "CloudSpring Sample Software 017",
+        "title": "AI Engineer",
+        "description": "This is a synthetic sample listing for a AI Engineer role in the AI / ML Engineering domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Pandas, NumPy, Machine Learning. Additional preferred skills include RAG, LLM. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Pandas",
+            "NumPy",
+            "Machine Learning"
+        ],
+        "preferred_skills": [
+            "RAG",
+            "LLM"
+        ],
+        "location": "Bengaluru",
+        "work_mode": "Hybrid",
+        "salary_min": 400000,
+        "salary_max": 600000
+    },
+    {
+        "external_id": "SAMPLE-0018",
+        "company": "Vertex Sample Technologies 018",
+        "title": "Data Analyst",
+        "description": "This is a synthetic sample listing for a Data Analyst role in the Data Engineering / Analytics domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include SQL, Data Analysis, Pandas. Additional preferred skills include Power BI, Tableau. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "SQL",
+            "Data Analysis",
+            "Pandas"
+        ],
+        "preferred_skills": [
+            "Power BI",
+            "Tableau"
+        ],
+        "location": "Noida",
+        "work_mode": "Remote",
+        "salary_min": 600000,
+        "salary_max": 1000000
+    },
+    {
+        "external_id": "SAMPLE-0019",
+        "company": "QuantumLeaf Sample Innovations 019",
+        "title": "Backend Software Engineer",
+        "description": "This is a synthetic sample listing for a Backend Software Engineer role in the Backend Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Python, REST APIs, PostgreSQL, SQL, FastAPI. Additional preferred skills include Redis. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Python",
+            "REST APIs",
+            "PostgreSQL",
+            "SQL",
+            "FastAPI"
+        ],
+        "preferred_skills": [
+            "Redis"
+        ],
+        "location": "Noida",
+        "work_mode": "Remote",
+        "salary_min": 1000000,
+        "salary_max": 1500000
+    },
+    {
+        "external_id": "SAMPLE-0020",
+        "company": "NovaBridge Sample Solutions 020",
+        "title": "Frontend Developer",
+        "description": "This is a synthetic sample listing for a Frontend Developer role in the Frontend Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include CSS, React, JavaScript. Additional preferred skills include Figma, Next.js. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "CSS",
+            "React",
+            "JavaScript"
+        ],
+        "preferred_skills": [
+            "Figma",
+            "Next.js"
+        ],
+        "location": "Noida",
+        "work_mode": "Remote",
+        "salary_min": 1000000,
+        "salary_max": 1600000
+    },
+    {
+        "external_id": "SAMPLE-0021",
+        "company": "BrightPath Sample Analytics 021",
+        "title": "Junior Cloud Developer",
+        "description": "This is a synthetic sample listing for a Junior Cloud Developer role in the Cloud / DevOps domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Linux, CI/CD, Git. Additional preferred skills include Kubernetes, Jenkins. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Linux",
+            "CI/CD",
+            "Git"
+        ],
+        "preferred_skills": [
+            "Kubernetes",
+            "Jenkins"
+        ],
+        "location": "Mumbai",
+        "work_mode": "Remote",
+        "salary_min": 1100000,
+        "salary_max": 1700000
+    },
+    {
+        "external_id": "SAMPLE-0022",
+        "company": "CoreStack Sample Systems 022",
+        "title": "Software Engineer",
+        "description": "This is a synthetic sample listing for a Software Engineer role in the Software Engineering domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Python, Git, Data Structures. Additional preferred skills include Linux. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Python",
+            "Git",
+            "Data Structures"
+        ],
+        "preferred_skills": [
+            "Linux"
+        ],
+        "location": "Pune",
+        "work_mode": "On-site",
+        "salary_min": 500000,
+        "salary_max": 1100000
+    },
+    {
+        "external_id": "SAMPLE-0023",
+        "company": "BlueOrbit Sample Labs 023",
+        "title": "Full Stack Developer",
+        "description": "This is a synthetic sample listing for a Full Stack Developer role in the Full Stack Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include React, Express, MongoDB, Node.js, JavaScript. Additional preferred skills include Redis. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "React",
+            "Express",
+            "MongoDB",
+            "Node.js",
+            "JavaScript"
+        ],
+        "preferred_skills": [
+            "Redis"
+        ],
+        "location": "Chennai",
+        "work_mode": "Hybrid",
+        "salary_min": 900000,
+        "salary_max": 1200000
+    },
+    {
+        "external_id": "SAMPLE-0024",
+        "company": "CloudSpring Sample Software 024",
+        "title": "Junior AI Developer",
+        "description": "This is a synthetic sample listing for a Junior AI Developer role in the AI / ML Engineering domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include NumPy, Python, Pandas, Machine Learning. Additional preferred skills include PyTorch. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "NumPy",
+            "Python",
+            "Pandas",
+            "Machine Learning"
+        ],
+        "preferred_skills": [
+            "PyTorch"
+        ],
+        "location": "Chennai",
+        "work_mode": "Remote",
+        "salary_min": 700000,
+        "salary_max": 1300000
+    },
+    {
+        "external_id": "SAMPLE-0025",
+        "company": "Vertex Sample Technologies 025",
+        "title": "Data Analyst",
+        "description": "This is a synthetic sample listing for a Data Analyst role in the Data Engineering / Analytics domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Pandas, Data Analysis, Python. Additional preferred skills include Apache Spark, Tableau. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Pandas",
+            "Data Analysis",
+            "Python"
+        ],
+        "preferred_skills": [
+            "Apache Spark",
+            "Tableau"
+        ],
+        "location": "Chennai",
+        "work_mode": "On-site",
+        "salary_min": 400000,
+        "salary_max": 1000000
+    },
+    {
+        "external_id": "SAMPLE-0026",
+        "company": "NextWave Sample Technologies 026",
+        "title": "Python Backend Engineer",
+        "description": "This is a synthetic sample listing for a Python Backend Engineer role in the Backend Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Python, REST APIs, PostgreSQL, SQL. Additional preferred skills include Docker, Redis. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Python",
+            "REST APIs",
+            "PostgreSQL",
+            "SQL"
+        ],
+        "preferred_skills": [
+            "Docker",
+            "Redis"
+        ],
+        "location": "Chennai",
+        "work_mode": "On-site",
+        "salary_min": 900000,
+        "salary_max": 1200000
+    },
+    {
+        "external_id": "SAMPLE-0027",
+        "company": "NextWave Sample Technologies 027",
+        "title": "UI Engineer",
+        "description": "This is a synthetic sample listing for a UI Engineer role in the Frontend Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include React, CSS, JavaScript. Additional preferred skills include Tailwind CSS. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "React",
+            "CSS",
+            "JavaScript"
+        ],
+        "preferred_skills": [
+            "Tailwind CSS"
+        ],
+        "location": "Chennai",
+        "work_mode": "Remote",
+        "salary_min": 900000,
+        "salary_max": 1200000
+    },
+    {
+        "external_id": "SAMPLE-0028",
+        "company": "CloudSpring Sample Software 028",
+        "title": "Infrastructure Engineer",
+        "description": "This is a synthetic sample listing for a Infrastructure Engineer role in the Cloud / DevOps domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Linux, CI/CD, AWS, Git, Docker. Additional preferred skills include Jenkins, Kubernetes. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Linux",
+            "CI/CD",
+            "AWS",
+            "Git",
+            "Docker"
+        ],
+        "preferred_skills": [
+            "Jenkins",
+            "Kubernetes"
+        ],
+        "location": "Bengaluru",
+        "work_mode": "Hybrid",
+        "salary_min": 1000000,
+        "salary_max": 1300000
+    },
+    {
+        "external_id": "SAMPLE-0029",
+        "company": "Northstar Sample Systems 029",
+        "title": "Software Engineer",
+        "description": "This is a synthetic sample listing for a Software Engineer role in the Software Engineering domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Java, Data Structures, Python, Git. Additional preferred skills include REST APIs, Docker. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Java",
+            "Data Structures",
+            "Python",
+            "Git"
+        ],
+        "preferred_skills": [
+            "REST APIs",
+            "Docker"
+        ],
+        "location": "Mumbai",
+        "work_mode": "Hybrid",
+        "salary_min": 700000,
+        "salary_max": 1000000
+    },
+    {
+        "external_id": "SAMPLE-0030",
+        "company": "NextWave Sample Technologies 030",
+        "title": "MERN Stack Developer",
+        "description": "This is a synthetic sample listing for a MERN Stack Developer role in the Full Stack Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Node.js, Express, JavaScript, CSS, React. Additional preferred skills include Tailwind CSS. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Node.js",
+            "Express",
+            "JavaScript",
+            "CSS",
+            "React"
+        ],
+        "preferred_skills": [
+            "Tailwind CSS"
+        ],
+        "location": "Pune",
+        "work_mode": "Remote",
+        "salary_min": 400000,
+        "salary_max": 900000
+    },
+    {
+        "external_id": "SAMPLE-0031",
+        "company": "BrightPath Sample Analytics 031",
+        "title": "Junior AI Developer",
+        "description": "This is a synthetic sample listing for a Junior AI Developer role in the AI / ML Engineering domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Machine Learning, Scikit-learn, Python, NumPy. Additional preferred skills include LLM, TensorFlow. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Machine Learning",
+            "Scikit-learn",
+            "Python",
+            "NumPy"
+        ],
+        "preferred_skills": [
+            "LLM",
+            "TensorFlow"
+        ],
+        "location": "Delhi NCR",
+        "work_mode": "On-site",
+        "salary_min": 500000,
+        "salary_max": 900000
+    },
+    {
+        "external_id": "SAMPLE-0032",
+        "company": "QuantumLeaf Sample Innovations 032",
+        "title": "Junior Data Scientist",
+        "description": "This is a synthetic sample listing for a Junior Data Scientist role in the Data Engineering / Analytics domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Data Analysis, Pandas, Python, Excel, SQL. Additional preferred skills include Apache Spark. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Data Analysis",
+            "Pandas",
+            "Python",
+            "Excel",
+            "SQL"
+        ],
+        "preferred_skills": [
+            "Apache Spark"
+        ],
+        "location": "Hyderabad",
+        "work_mode": "On-site",
+        "salary_min": 800000,
+        "salary_max": 1000000
+    },
+    {
+        "external_id": "SAMPLE-0033",
+        "company": "BrightPath Sample Analytics 033",
+        "title": "API Developer",
+        "description": "This is a synthetic sample listing for a API Developer role in the Backend Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include PostgreSQL, SQL, REST APIs, Python, FastAPI. Additional preferred skills include Docker. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "PostgreSQL",
+            "SQL",
+            "REST APIs",
+            "Python",
+            "FastAPI"
+        ],
+        "preferred_skills": [
+            "Docker"
+        ],
+        "location": "Bengaluru",
+        "work_mode": "On-site",
+        "salary_min": 400000,
+        "salary_max": 900000
+    },
+    {
+        "external_id": "SAMPLE-0034",
+        "company": "QuantumLeaf Sample Innovations 034",
+        "title": "React Developer",
+        "description": "This is a synthetic sample listing for a React Developer role in the Frontend Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include CSS, React, HTML, JavaScript. Additional preferred skills include Next.js, Tailwind CSS. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "CSS",
+            "React",
+            "HTML",
+            "JavaScript"
+        ],
+        "preferred_skills": [
+            "Next.js",
+            "Tailwind CSS"
+        ],
+        "location": "Chennai",
+        "work_mode": "On-site",
+        "salary_min": 800000,
+        "salary_max": 1400000
+    },
+    {
+        "external_id": "SAMPLE-0035",
+        "company": "Pinnacle Sample Digital 035",
+        "title": "Junior Cloud Developer",
+        "description": "This is a synthetic sample listing for a Junior Cloud Developer role in the Cloud / DevOps domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Git, Docker, Linux, AWS. Additional preferred skills include Jenkins, Kubernetes. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Git",
+            "Docker",
+            "Linux",
+            "AWS"
+        ],
+        "preferred_skills": [
+            "Jenkins",
+            "Kubernetes"
+        ],
+        "location": "Bengaluru",
+        "work_mode": "Hybrid",
+        "salary_min": 800000,
+        "salary_max": 1300000
+    },
+    {
+        "external_id": "SAMPLE-0036",
+        "company": "BrightPath Sample Analytics 036",
+        "title": "Junior Software Engineer",
+        "description": "This is a synthetic sample listing for a Junior Software Engineer role in the Software Engineering domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Git, Data Structures, C++, Java. Additional preferred skills include Linux, Docker. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Git",
+            "Data Structures",
+            "C++",
+            "Java"
+        ],
+        "preferred_skills": [
+            "Linux",
+            "Docker"
+        ],
+        "location": "Hyderabad",
+        "work_mode": "Hybrid",
+        "salary_min": 1100000,
+        "salary_max": 1400000
+    },
+    {
+        "external_id": "SAMPLE-0037",
+        "company": "NextWave Sample Technologies 037",
+        "title": "Full Stack Engineer",
+        "description": "This is a synthetic sample listing for a Full Stack Engineer role in the Full Stack Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include CSS, JavaScript, Node.js. Additional preferred skills include TypeScript. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "CSS",
+            "JavaScript",
+            "Node.js"
+        ],
+        "preferred_skills": [
+            "TypeScript"
+        ],
+        "location": "Bengaluru",
+        "work_mode": "Remote",
+        "salary_min": 600000,
+        "salary_max": 800000
+    },
+    {
+        "external_id": "SAMPLE-0038",
+        "company": "NovaBridge Sample Solutions 038",
+        "title": "AI Engineer",
+        "description": "This is a synthetic sample listing for a AI Engineer role in the AI / ML Engineering domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Pandas, Machine Learning, NumPy, Scikit-learn. Additional preferred skills include RAG, PyTorch. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Pandas",
+            "Machine Learning",
+            "NumPy",
+            "Scikit-learn"
+        ],
+        "preferred_skills": [
+            "RAG",
+            "PyTorch"
+        ],
+        "location": "Hyderabad",
+        "work_mode": "Hybrid",
+        "salary_min": 600000,
+        "salary_max": 800000
+    },
+    {
+        "external_id": "SAMPLE-0039",
+        "company": "NextWave Sample Technologies 039",
+        "title": "Data Engineer",
+        "description": "This is a synthetic sample listing for a Data Engineer role in the Data Engineering / Analytics domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Data Analysis, Excel, Python, Pandas, SQL. Additional preferred skills include Power BI, Tableau. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Data Analysis",
+            "Excel",
+            "Python",
+            "Pandas",
+            "SQL"
+        ],
+        "preferred_skills": [
+            "Power BI",
+            "Tableau"
+        ],
+        "location": "Gurugram",
+        "work_mode": "On-site",
+        "salary_min": 900000,
+        "salary_max": 1400000
+    },
+    {
+        "external_id": "SAMPLE-0040",
+        "company": "Pinnacle Sample Digital 040",
+        "title": "Python Backend Engineer",
+        "description": "This is a synthetic sample listing for a Python Backend Engineer role in the Backend Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include SQL, REST APIs, FastAPI, Python, PostgreSQL. Additional preferred skills include AWS, Redis. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "SQL",
+            "REST APIs",
+            "FastAPI",
+            "Python",
+            "PostgreSQL"
+        ],
+        "preferred_skills": [
+            "AWS",
+            "Redis"
+        ],
+        "location": "Hyderabad",
+        "work_mode": "On-site",
+        "salary_min": 800000,
+        "salary_max": 1300000
+    },
+    {
+        "external_id": "SAMPLE-0041",
+        "company": "NovaBridge Sample Solutions 041",
+        "title": "React Developer",
+        "description": "This is a synthetic sample listing for a React Developer role in the Frontend Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include HTML, TypeScript, CSS, React. Additional preferred skills include Tailwind CSS. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "HTML",
+            "TypeScript",
+            "CSS",
+            "React"
+        ],
+        "preferred_skills": [
+            "Tailwind CSS"
+        ],
+        "location": "Mumbai",
+        "work_mode": "On-site",
+        "salary_min": 700000,
+        "salary_max": 1200000
+    },
+    {
+        "external_id": "SAMPLE-0042",
+        "company": "QuantumLeaf Sample Innovations 042",
+        "title": "Cloud Engineer",
+        "description": "This is a synthetic sample listing for a Cloud Engineer role in the Cloud / DevOps domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include AWS, Git, CI/CD, Docker. Additional preferred skills include Kubernetes, Jenkins. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "AWS",
+            "Git",
+            "CI/CD",
+            "Docker"
+        ],
+        "preferred_skills": [
+            "Kubernetes",
+            "Jenkins"
+        ],
+        "location": "Bengaluru",
+        "work_mode": "On-site",
+        "salary_min": 1000000,
+        "salary_max": 1500000
+    },
+    {
+        "external_id": "SAMPLE-0043",
+        "company": "NextWave Sample Technologies 043",
+        "title": "Software Development Engineer",
+        "description": "This is a synthetic sample listing for a Software Development Engineer role in the Software Engineering domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include C++, Data Structures, SQL. Additional preferred skills include REST APIs, Docker. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "C++",
+            "Data Structures",
+            "SQL"
+        ],
+        "preferred_skills": [
+            "REST APIs",
+            "Docker"
+        ],
+        "location": "Chennai",
+        "work_mode": "Hybrid",
+        "salary_min": 1100000,
+        "salary_max": 1400000
+    },
+    {
+        "external_id": "SAMPLE-0044",
+        "company": "QuantumLeaf Sample Innovations 044",
+        "title": "Full Stack Developer",
+        "description": "This is a synthetic sample listing for a Full Stack Developer role in the Full Stack Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Node.js, HTML, Express, JavaScript. Additional preferred skills include TypeScript, Redis. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Node.js",
+            "HTML",
+            "Express",
+            "JavaScript"
+        ],
+        "preferred_skills": [
+            "TypeScript",
+            "Redis"
+        ],
+        "location": "Bengaluru",
+        "work_mode": "Remote",
+        "salary_min": 1000000,
+        "salary_max": 1600000
+    },
+    {
+        "external_id": "SAMPLE-0045",
+        "company": "QuantumLeaf Sample Innovations 045",
+        "title": "Machine Learning Engineer",
+        "description": "This is a synthetic sample listing for a Machine Learning Engineer role in the AI / ML Engineering domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Machine Learning, Python, Scikit-learn, NumPy. Additional preferred skills include TensorFlow, RAG. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Machine Learning",
+            "Python",
+            "Scikit-learn",
+            "NumPy"
+        ],
+        "preferred_skills": [
+            "TensorFlow",
+            "RAG"
+        ],
+        "location": "Gurugram",
+        "work_mode": "Hybrid",
+        "salary_min": 900000,
+        "salary_max": 1300000
+    },
+    {
+        "external_id": "SAMPLE-0046",
+        "company": "NovaBridge Sample Solutions 046",
+        "title": "Business Intelligence Analyst",
+        "description": "This is a synthetic sample listing for a Business Intelligence Analyst role in the Data Engineering / Analytics domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Excel, Python, Pandas. Additional preferred skills include Tableau. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Excel",
+            "Python",
+            "Pandas"
+        ],
+        "preferred_skills": [
+            "Tableau"
+        ],
+        "location": "Bengaluru",
+        "work_mode": "Remote",
+        "salary_min": 700000,
+        "salary_max": 900000
+    },
+    {
+        "external_id": "SAMPLE-0047",
+        "company": "Pinnacle Sample Digital 047",
+        "title": "Python Backend Engineer",
+        "description": "This is a synthetic sample listing for a Python Backend Engineer role in the Backend Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include REST APIs, FastAPI, Python. Additional preferred skills include Docker. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "REST APIs",
+            "FastAPI",
+            "Python"
+        ],
+        "preferred_skills": [
+            "Docker"
+        ],
+        "location": "Pune",
+        "work_mode": "Hybrid",
+        "salary_min": 500000,
+        "salary_max": 1100000
+    },
+    {
+        "external_id": "SAMPLE-0048",
+        "company": "NovaBridge Sample Solutions 048",
+        "title": "UI Engineer",
+        "description": "This is a synthetic sample listing for a UI Engineer role in the Frontend Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include TypeScript, React, CSS. Additional preferred skills include Tailwind CSS, Next.js. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "TypeScript",
+            "React",
+            "CSS"
+        ],
+        "preferred_skills": [
+            "Tailwind CSS",
+            "Next.js"
+        ],
+        "location": "Gurugram",
+        "work_mode": "Hybrid",
+        "salary_min": 800000,
+        "salary_max": 1400000
+    },
+    {
+        "external_id": "SAMPLE-0049",
+        "company": "CloudSpring Sample Software 049",
+        "title": "Cloud Engineer",
+        "description": "This is a synthetic sample listing for a Cloud Engineer role in the Cloud / DevOps domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Docker, Linux, Git, CI/CD, AWS. Additional preferred skills include Terraform. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Docker",
+            "Linux",
+            "Git",
+            "CI/CD",
+            "AWS"
+        ],
+        "preferred_skills": [
+            "Terraform"
+        ],
+        "location": "Hyderabad",
+        "work_mode": "On-site",
+        "salary_min": 1000000,
+        "salary_max": 1400000
+    },
+    {
+        "external_id": "SAMPLE-0050",
+        "company": "BrightPath Sample Analytics 050",
+        "title": "Software Engineer",
+        "description": "This is a synthetic sample listing for a Software Engineer role in the Software Engineering domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include SQL, Python, Data Structures, Java. Additional preferred skills include REST APIs, Docker. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "SQL",
+            "Python",
+            "Data Structures",
+            "Java"
+        ],
+        "preferred_skills": [
+            "REST APIs",
+            "Docker"
+        ],
+        "location": "Chennai",
+        "work_mode": "On-site",
+        "salary_min": 1000000,
+        "salary_max": 1300000
+    },
+    {
+        "external_id": "SAMPLE-0051",
+        "company": "CoreStack Sample Systems 051",
+        "title": "Web Application Developer",
+        "description": "This is a synthetic sample listing for a Web Application Developer role in the Full Stack Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Express, HTML, MongoDB, Node.js. Additional preferred skills include TypeScript, Redis. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Express",
+            "HTML",
+            "MongoDB",
+            "Node.js"
+        ],
+        "preferred_skills": [
+            "TypeScript",
+            "Redis"
+        ],
+        "location": "Pune",
+        "work_mode": "Hybrid",
+        "salary_min": 800000,
+        "salary_max": 1300000
+    },
+    {
+        "external_id": "SAMPLE-0052",
+        "company": "Pinnacle Sample Digital 052",
+        "title": "Applied AI Engineer",
+        "description": "This is a synthetic sample listing for a Applied AI Engineer role in the AI / ML Engineering domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Python, Pandas, Machine Learning, Scikit-learn. Additional preferred skills include TensorFlow, RAG. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Python",
+            "Pandas",
+            "Machine Learning",
+            "Scikit-learn"
+        ],
+        "preferred_skills": [
+            "TensorFlow",
+            "RAG"
+        ],
+        "location": "Chennai",
+        "work_mode": "On-site",
+        "salary_min": 800000,
+        "salary_max": 1200000
+    },
+    {
+        "external_id": "SAMPLE-0053",
+        "company": "Vertex Sample Technologies 053",
+        "title": "Data Analyst",
+        "description": "This is a synthetic sample listing for a Data Analyst role in the Data Engineering / Analytics domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include SQL, Python, Excel, Data Analysis, Pandas. Additional preferred skills include Apache Spark. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "SQL",
+            "Python",
+            "Excel",
+            "Data Analysis",
+            "Pandas"
+        ],
+        "preferred_skills": [
+            "Apache Spark"
+        ],
+        "location": "Noida",
+        "work_mode": "Remote",
+        "salary_min": 1100000,
+        "salary_max": 1600000
+    },
+    {
+        "external_id": "SAMPLE-0054",
+        "company": "NextWave Sample Technologies 054",
+        "title": "API Developer",
+        "description": "This is a synthetic sample listing for a API Developer role in the Backend Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include SQL, FastAPI, REST APIs. Additional preferred skills include Docker, AWS. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "SQL",
+            "FastAPI",
+            "REST APIs"
+        ],
+        "preferred_skills": [
+            "Docker",
+            "AWS"
+        ],
+        "location": "Delhi NCR",
+        "work_mode": "Hybrid",
+        "salary_min": 1000000,
+        "salary_max": 1600000
+    },
+    {
+        "external_id": "SAMPLE-0055",
+        "company": "CoreStack Sample Systems 055",
+        "title": "UI Engineer",
+        "description": "This is a synthetic sample listing for a UI Engineer role in the Frontend Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include HTML, JavaScript, React, TypeScript. Additional preferred skills include Tailwind CSS, Next.js. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "HTML",
+            "JavaScript",
+            "React",
+            "TypeScript"
+        ],
+        "preferred_skills": [
+            "Tailwind CSS",
+            "Next.js"
+        ],
+        "location": "Noida",
+        "work_mode": "Hybrid",
+        "salary_min": 700000,
+        "salary_max": 1000000
+    },
+    {
+        "external_id": "SAMPLE-0056",
+        "company": "Northstar Sample Systems 056",
+        "title": "Junior Cloud Developer",
+        "description": "This is a synthetic sample listing for a Junior Cloud Developer role in the Cloud / DevOps domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Docker, Git, Linux. Additional preferred skills include Kubernetes, Terraform. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Docker",
+            "Git",
+            "Linux"
+        ],
+        "preferred_skills": [
+            "Kubernetes",
+            "Terraform"
+        ],
+        "location": "Mumbai",
+        "work_mode": "Hybrid",
+        "salary_min": 400000,
+        "salary_max": 1000000
+    },
+    {
+        "external_id": "SAMPLE-0057",
+        "company": "Pinnacle Sample Digital 057",
+        "title": "Software Engineer",
+        "description": "This is a synthetic sample listing for a Software Engineer role in the Software Engineering domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include C++, Java, SQL, Python, Data Structures. Additional preferred skills include Linux, REST APIs. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "C++",
+            "Java",
+            "SQL",
+            "Python",
+            "Data Structures"
+        ],
+        "preferred_skills": [
+            "Linux",
+            "REST APIs"
+        ],
+        "location": "Mumbai",
+        "work_mode": "Remote",
+        "salary_min": 1100000,
+        "salary_max": 1500000
+    },
+    {
+        "external_id": "SAMPLE-0058",
+        "company": "NovaBridge Sample Solutions 058",
+        "title": "Web Application Developer",
+        "description": "This is a synthetic sample listing for a Web Application Developer role in the Full Stack Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include CSS, React, Express. Additional preferred skills include TypeScript, Redis. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "CSS",
+            "React",
+            "Express"
+        ],
+        "preferred_skills": [
+            "TypeScript",
+            "Redis"
+        ],
+        "location": "Chennai",
+        "work_mode": "Remote",
+        "salary_min": 600000,
+        "salary_max": 900000
+    },
+    {
+        "external_id": "SAMPLE-0059",
+        "company": "Vertex Sample Technologies 059",
+        "title": "AI Engineer",
+        "description": "This is a synthetic sample listing for a AI Engineer role in the AI / ML Engineering domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Pandas, Machine Learning, NumPy, Scikit-learn, Python. Additional preferred skills include LLM, RAG. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Pandas",
+            "Machine Learning",
+            "NumPy",
+            "Scikit-learn",
+            "Python"
+        ],
+        "preferred_skills": [
+            "LLM",
+            "RAG"
+        ],
+        "location": "Bengaluru",
+        "work_mode": "On-site",
+        "salary_min": 1000000,
+        "salary_max": 1400000
+    },
+    {
+        "external_id": "SAMPLE-0060",
+        "company": "NextWave Sample Technologies 060",
+        "title": "Data Engineer",
+        "description": "This is a synthetic sample listing for a Data Engineer role in the Data Engineering / Analytics domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include SQL, Pandas, Excel, Python, Data Analysis. Additional preferred skills include Power BI. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "SQL",
+            "Pandas",
+            "Excel",
+            "Python",
+            "Data Analysis"
+        ],
+        "preferred_skills": [
+            "Power BI"
+        ],
+        "location": "Bengaluru",
+        "work_mode": "Hybrid",
+        "salary_min": 500000,
+        "salary_max": 800000
+    },
+    {
+        "external_id": "SAMPLE-0061",
+        "company": "Vertex Sample Technologies 061",
+        "title": "Backend Software Engineer",
+        "description": "This is a synthetic sample listing for a Backend Software Engineer role in the Backend Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Python, FastAPI, SQL, PostgreSQL. Additional preferred skills include Redis, AWS. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Python",
+            "FastAPI",
+            "SQL",
+            "PostgreSQL"
+        ],
+        "preferred_skills": [
+            "Redis",
+            "AWS"
+        ],
+        "location": "Pune",
+        "work_mode": "Hybrid",
+        "salary_min": 800000,
+        "salary_max": 1400000
+    },
+    {
+        "external_id": "SAMPLE-0062",
+        "company": "Pinnacle Sample Digital 062",
+        "title": "React Developer",
+        "description": "This is a synthetic sample listing for a React Developer role in the Frontend Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include JavaScript, HTML, React, CSS, TypeScript. Additional preferred skills include Figma. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "JavaScript",
+            "HTML",
+            "React",
+            "CSS",
+            "TypeScript"
+        ],
+        "preferred_skills": [
+            "Figma"
+        ],
+        "location": "Hyderabad",
+        "work_mode": "Hybrid",
+        "salary_min": 800000,
+        "salary_max": 1300000
+    },
+    {
+        "external_id": "SAMPLE-0063",
+        "company": "Vertex Sample Technologies 063",
+        "title": "Infrastructure Engineer",
+        "description": "This is a synthetic sample listing for a Infrastructure Engineer role in the Cloud / DevOps domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include CI/CD, AWS, Docker, Linux. Additional preferred skills include Terraform. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "CI/CD",
+            "AWS",
+            "Docker",
+            "Linux"
+        ],
+        "preferred_skills": [
+            "Terraform"
+        ],
+        "location": "Chennai",
+        "work_mode": "Remote",
+        "salary_min": 900000,
+        "salary_max": 1500000
+    },
+    {
+        "external_id": "SAMPLE-0064",
+        "company": "BlueOrbit Sample Labs 064",
+        "title": "Junior Software Engineer",
+        "description": "This is a synthetic sample listing for a Junior Software Engineer role in the Software Engineering domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Git, Data Structures, Python, C++, Java. Additional preferred skills include Docker. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Git",
+            "Data Structures",
+            "Python",
+            "C++",
+            "Java"
+        ],
+        "preferred_skills": [
+            "Docker"
+        ],
+        "location": "Noida",
+        "work_mode": "Hybrid",
+        "salary_min": 1100000,
+        "salary_max": 1700000
+    },
+    {
+        "external_id": "SAMPLE-0065",
+        "company": "NextWave Sample Technologies 065",
+        "title": "Web Application Developer",
+        "description": "This is a synthetic sample listing for a Web Application Developer role in the Full Stack Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include CSS, Express, React, HTML, JavaScript. Additional preferred skills include Tailwind CSS, Redis. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "CSS",
+            "Express",
+            "React",
+            "HTML",
+            "JavaScript"
+        ],
+        "preferred_skills": [
+            "Tailwind CSS",
+            "Redis"
+        ],
+        "location": "Delhi NCR",
+        "work_mode": "Hybrid",
+        "salary_min": 500000,
+        "salary_max": 800000
+    },
+    {
+        "external_id": "SAMPLE-0066",
+        "company": "BrightPath Sample Analytics 066",
+        "title": "Junior AI Developer",
+        "description": "This is a synthetic sample listing for a Junior AI Developer role in the AI / ML Engineering domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Pandas, Python, Machine Learning, Scikit-learn, NumPy. Additional preferred skills include LLM, PyTorch. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Pandas",
+            "Python",
+            "Machine Learning",
+            "Scikit-learn",
+            "NumPy"
+        ],
+        "preferred_skills": [
+            "LLM",
+            "PyTorch"
+        ],
+        "location": "Bengaluru",
+        "work_mode": "On-site",
+        "salary_min": 1000000,
+        "salary_max": 1600000
+    },
+    {
+        "external_id": "SAMPLE-0067",
+        "company": "BlueOrbit Sample Labs 067",
+        "title": "Junior Data Scientist",
+        "description": "This is a synthetic sample listing for a Junior Data Scientist role in the Data Engineering / Analytics domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Python, SQL, Pandas, Excel. Additional preferred skills include Apache Spark, Tableau. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Python",
+            "SQL",
+            "Pandas",
+            "Excel"
+        ],
+        "preferred_skills": [
+            "Apache Spark",
+            "Tableau"
+        ],
+        "location": "Chennai",
+        "work_mode": "On-site",
+        "salary_min": 400000,
+        "salary_max": 700000
+    },
+    {
+        "external_id": "SAMPLE-0068",
+        "company": "NovaBridge Sample Solutions 068",
+        "title": "API Developer",
+        "description": "This is a synthetic sample listing for a API Developer role in the Backend Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include SQL, Python, REST APIs, PostgreSQL. Additional preferred skills include Docker. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "SQL",
+            "Python",
+            "REST APIs",
+            "PostgreSQL"
+        ],
+        "preferred_skills": [
+            "Docker"
+        ],
+        "location": "Gurugram",
+        "work_mode": "Remote",
+        "salary_min": 400000,
+        "salary_max": 1000000
+    },
+    {
+        "external_id": "SAMPLE-0069",
+        "company": "BlueOrbit Sample Labs 069",
+        "title": "Frontend Developer",
+        "description": "This is a synthetic sample listing for a Frontend Developer role in the Frontend Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include React, JavaScript, CSS, HTML. Additional preferred skills include Figma, Next.js. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "React",
+            "JavaScript",
+            "CSS",
+            "HTML"
+        ],
+        "preferred_skills": [
+            "Figma",
+            "Next.js"
+        ],
+        "location": "Noida",
+        "work_mode": "On-site",
+        "salary_min": 1100000,
+        "salary_max": 1400000
+    },
+    {
+        "external_id": "SAMPLE-0070",
+        "company": "Pinnacle Sample Digital 070",
+        "title": "Infrastructure Engineer",
+        "description": "This is a synthetic sample listing for a Infrastructure Engineer role in the Cloud / DevOps domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include CI/CD, Docker, Linux. Additional preferred skills include Terraform, Jenkins. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "CI/CD",
+            "Docker",
+            "Linux"
+        ],
+        "preferred_skills": [
+            "Terraform",
+            "Jenkins"
+        ],
+        "location": "Chennai",
+        "work_mode": "On-site",
+        "salary_min": 800000,
+        "salary_max": 1000000
+    },
+    {
+        "external_id": "SAMPLE-0071",
+        "company": "NovaBridge Sample Solutions 071",
+        "title": "Software Development Engineer",
+        "description": "This is a synthetic sample listing for a Software Development Engineer role in the Software Engineering domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include SQL, Git, Data Structures. Additional preferred skills include Linux, REST APIs. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "SQL",
+            "Git",
+            "Data Structures"
+        ],
+        "preferred_skills": [
+            "Linux",
+            "REST APIs"
+        ],
+        "location": "Pune",
+        "work_mode": "On-site",
+        "salary_min": 1100000,
+        "salary_max": 1500000
+    },
+    {
+        "external_id": "SAMPLE-0072",
+        "company": "Northstar Sample Systems 072",
+        "title": "Web Application Developer",
+        "description": "This is a synthetic sample listing for a Web Application Developer role in the Full Stack Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include CSS, Express, React. Additional preferred skills include Redis, Tailwind CSS. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "CSS",
+            "Express",
+            "React"
+        ],
+        "preferred_skills": [
+            "Redis",
+            "Tailwind CSS"
+        ],
+        "location": "Mumbai",
+        "work_mode": "Hybrid",
+        "salary_min": 1000000,
+        "salary_max": 1500000
+    },
+    {
+        "external_id": "SAMPLE-0073",
+        "company": "NextWave Sample Technologies 073",
+        "title": "Machine Learning Engineer",
+        "description": "This is a synthetic sample listing for a Machine Learning Engineer role in the AI / ML Engineering domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Scikit-learn, NumPy, Python, Machine Learning, Pandas. Additional preferred skills include PyTorch, LLM. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Scikit-learn",
+            "NumPy",
+            "Python",
+            "Machine Learning",
+            "Pandas"
+        ],
+        "preferred_skills": [
+            "PyTorch",
+            "LLM"
+        ],
+        "location": "Mumbai",
+        "work_mode": "Remote",
+        "salary_min": 600000,
+        "salary_max": 1100000
+    },
+    {
+        "external_id": "SAMPLE-0074",
+        "company": "Vertex Sample Technologies 074",
+        "title": "Business Intelligence Analyst",
+        "description": "This is a synthetic sample listing for a Business Intelligence Analyst role in the Data Engineering / Analytics domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Data Analysis, Excel, Pandas, Python. Additional preferred skills include Apache Spark, Tableau. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Data Analysis",
+            "Excel",
+            "Pandas",
+            "Python"
+        ],
+        "preferred_skills": [
+            "Apache Spark",
+            "Tableau"
+        ],
+        "location": "Bengaluru",
+        "work_mode": "On-site",
+        "salary_min": 900000,
+        "salary_max": 1400000
+    },
+    {
+        "external_id": "SAMPLE-0075",
+        "company": "Pinnacle Sample Digital 075",
+        "title": "Python Backend Engineer",
+        "description": "This is a synthetic sample listing for a Python Backend Engineer role in the Backend Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include PostgreSQL, FastAPI, REST APIs, Python, SQL. Additional preferred skills include AWS. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "PostgreSQL",
+            "FastAPI",
+            "REST APIs",
+            "Python",
+            "SQL"
+        ],
+        "preferred_skills": [
+            "AWS"
+        ],
+        "location": "Mumbai",
+        "work_mode": "On-site",
+        "salary_min": 500000,
+        "salary_max": 1000000
+    },
+    {
+        "external_id": "SAMPLE-0076",
+        "company": "BlueOrbit Sample Labs 076",
+        "title": "Frontend Developer",
+        "description": "This is a synthetic sample listing for a Frontend Developer role in the Frontend Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include HTML, React, JavaScript. Additional preferred skills include Figma, Next.js. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "HTML",
+            "React",
+            "JavaScript"
+        ],
+        "preferred_skills": [
+            "Figma",
+            "Next.js"
+        ],
+        "location": "Gurugram",
+        "work_mode": "On-site",
+        "salary_min": 600000,
+        "salary_max": 900000
+    },
+    {
+        "external_id": "SAMPLE-0077",
+        "company": "Pinnacle Sample Digital 077",
+        "title": "DevOps Engineer",
+        "description": "This is a synthetic sample listing for a DevOps Engineer role in the Cloud / DevOps domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Linux, AWS, Git. Additional preferred skills include Terraform. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Linux",
+            "AWS",
+            "Git"
+        ],
+        "preferred_skills": [
+            "Terraform"
+        ],
+        "location": "Noida",
+        "work_mode": "On-site",
+        "salary_min": 600000,
+        "salary_max": 900000
+    },
+    {
+        "external_id": "SAMPLE-0078",
+        "company": "QuantumLeaf Sample Innovations 078",
+        "title": "Software Development Engineer",
+        "description": "This is a synthetic sample listing for a Software Development Engineer role in the Software Engineering domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Data Structures, Python, SQL, Java. Additional preferred skills include Docker. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Data Structures",
+            "Python",
+            "SQL",
+            "Java"
+        ],
+        "preferred_skills": [
+            "Docker"
+        ],
+        "location": "Chennai",
+        "work_mode": "On-site",
+        "salary_min": 1100000,
+        "salary_max": 1500000
+    },
+    {
+        "external_id": "SAMPLE-0079",
+        "company": "Pinnacle Sample Digital 079",
+        "title": "Full Stack Engineer",
+        "description": "This is a synthetic sample listing for a Full Stack Engineer role in the Full Stack Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include CSS, Node.js, JavaScript, Express. Additional preferred skills include TypeScript, Redis. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "CSS",
+            "Node.js",
+            "JavaScript",
+            "Express"
+        ],
+        "preferred_skills": [
+            "TypeScript",
+            "Redis"
+        ],
+        "location": "Delhi NCR",
+        "work_mode": "On-site",
+        "salary_min": 1000000,
+        "salary_max": 1600000
+    },
+    {
+        "external_id": "SAMPLE-0080",
+        "company": "NovaBridge Sample Solutions 080",
+        "title": "Junior AI Developer",
+        "description": "This is a synthetic sample listing for a Junior AI Developer role in the AI / ML Engineering domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Pandas, NumPy, Python. Additional preferred skills include RAG. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Pandas",
+            "NumPy",
+            "Python"
+        ],
+        "preferred_skills": [
+            "RAG"
+        ],
+        "location": "Delhi NCR",
+        "work_mode": "Remote",
+        "salary_min": 800000,
+        "salary_max": 1100000
+    },
+    {
+        "external_id": "SAMPLE-0081",
+        "company": "QuantumLeaf Sample Innovations 081",
+        "title": "Business Intelligence Analyst",
+        "description": "This is a synthetic sample listing for a Business Intelligence Analyst role in the Data Engineering / Analytics domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include SQL, Python, Pandas, Excel, Data Analysis. Additional preferred skills include Power BI, Tableau. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "SQL",
+            "Python",
+            "Pandas",
+            "Excel",
+            "Data Analysis"
+        ],
+        "preferred_skills": [
+            "Power BI",
+            "Tableau"
+        ],
+        "location": "Chennai",
+        "work_mode": "Hybrid",
+        "salary_min": 600000,
+        "salary_max": 800000
+    },
+    {
+        "external_id": "SAMPLE-0082",
+        "company": "NextWave Sample Technologies 082",
+        "title": "Python Backend Engineer",
+        "description": "This is a synthetic sample listing for a Python Backend Engineer role in the Backend Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include FastAPI, PostgreSQL, SQL. Additional preferred skills include Redis, Docker. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "FastAPI",
+            "PostgreSQL",
+            "SQL"
+        ],
+        "preferred_skills": [
+            "Redis",
+            "Docker"
+        ],
+        "location": "Delhi NCR",
+        "work_mode": "Remote",
+        "salary_min": 1100000,
+        "salary_max": 1500000
+    },
+    {
+        "external_id": "SAMPLE-0083",
+        "company": "CloudSpring Sample Software 083",
+        "title": "Frontend Developer",
+        "description": "This is a synthetic sample listing for a Frontend Developer role in the Frontend Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include JavaScript, CSS, HTML. Additional preferred skills include Tailwind CSS, Figma. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "JavaScript",
+            "CSS",
+            "HTML"
+        ],
+        "preferred_skills": [
+            "Tailwind CSS",
+            "Figma"
+        ],
+        "location": "Hyderabad",
+        "work_mode": "Hybrid",
+        "salary_min": 400000,
+        "salary_max": 800000
+    },
+    {
+        "external_id": "SAMPLE-0084",
+        "company": "Vertex Sample Technologies 084",
+        "title": "Junior Cloud Developer",
+        "description": "This is a synthetic sample listing for a Junior Cloud Developer role in the Cloud / DevOps domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include AWS, Git, Linux, CI/CD, Docker. Additional preferred skills include Jenkins. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "AWS",
+            "Git",
+            "Linux",
+            "CI/CD",
+            "Docker"
+        ],
+        "preferred_skills": [
+            "Jenkins"
+        ],
+        "location": "Pune",
+        "work_mode": "On-site",
+        "salary_min": 900000,
+        "salary_max": 1500000
+    },
+    {
+        "external_id": "SAMPLE-0085",
+        "company": "BrightPath Sample Analytics 085",
+        "title": "Software Development Engineer",
+        "description": "This is a synthetic sample listing for a Software Development Engineer role in the Software Engineering domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include C++, SQL, Python, Git, Data Structures. Additional preferred skills include Linux. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "C++",
+            "SQL",
+            "Python",
+            "Git",
+            "Data Structures"
+        ],
+        "preferred_skills": [
+            "Linux"
+        ],
+        "location": "Hyderabad",
+        "work_mode": "Remote",
+        "salary_min": 1100000,
+        "salary_max": 1300000
+    },
+    {
+        "external_id": "SAMPLE-0086",
+        "company": "Northstar Sample Systems 086",
+        "title": "MERN Stack Developer",
+        "description": "This is a synthetic sample listing for a MERN Stack Developer role in the Full Stack Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Express, Node.js, MongoDB, CSS. Additional preferred skills include Tailwind CSS. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Express",
+            "Node.js",
+            "MongoDB",
+            "CSS"
+        ],
+        "preferred_skills": [
+            "Tailwind CSS"
+        ],
+        "location": "Gurugram",
+        "work_mode": "Hybrid",
+        "salary_min": 500000,
+        "salary_max": 1000000
+    },
+    {
+        "external_id": "SAMPLE-0087",
+        "company": "QuantumLeaf Sample Innovations 087",
+        "title": "Junior AI Developer",
+        "description": "This is a synthetic sample listing for a Junior AI Developer role in the AI / ML Engineering domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Pandas, Scikit-learn, Python. Additional preferred skills include PyTorch, LLM. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Pandas",
+            "Scikit-learn",
+            "Python"
+        ],
+        "preferred_skills": [
+            "PyTorch",
+            "LLM"
+        ],
+        "location": "Delhi NCR",
+        "work_mode": "Remote",
+        "salary_min": 900000,
+        "salary_max": 1500000
+    },
+    {
+        "external_id": "SAMPLE-0088",
+        "company": "BlueOrbit Sample Labs 088",
+        "title": "Business Intelligence Analyst",
+        "description": "This is a synthetic sample listing for a Business Intelligence Analyst role in the Data Engineering / Analytics domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Python, Excel, Data Analysis. Additional preferred skills include Apache Spark. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Python",
+            "Excel",
+            "Data Analysis"
+        ],
+        "preferred_skills": [
+            "Apache Spark"
+        ],
+        "location": "Delhi NCR",
+        "work_mode": "Remote",
+        "salary_min": 400000,
+        "salary_max": 600000
+    },
+    {
+        "external_id": "SAMPLE-0089",
+        "company": "BlueOrbit Sample Labs 089",
+        "title": "Python Backend Engineer",
+        "description": "This is a synthetic sample listing for a Python Backend Engineer role in the Backend Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include REST APIs, FastAPI, PostgreSQL. Additional preferred skills include Redis. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "REST APIs",
+            "FastAPI",
+            "PostgreSQL"
+        ],
+        "preferred_skills": [
+            "Redis"
+        ],
+        "location": "Bengaluru",
+        "work_mode": "Hybrid",
+        "salary_min": 900000,
+        "salary_max": 1200000
+    },
+    {
+        "external_id": "SAMPLE-0090",
+        "company": "BlueOrbit Sample Labs 090",
+        "title": "React Developer",
+        "description": "This is a synthetic sample listing for a React Developer role in the Frontend Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include HTML, JavaScript, React, TypeScript, CSS. Additional preferred skills include Figma. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "HTML",
+            "JavaScript",
+            "React",
+            "TypeScript",
+            "CSS"
+        ],
+        "preferred_skills": [
+            "Figma"
+        ],
+        "location": "Delhi NCR",
+        "work_mode": "Remote",
+        "salary_min": 700000,
+        "salary_max": 1300000
+    },
+    {
+        "external_id": "SAMPLE-0091",
+        "company": "BrightPath Sample Analytics 091",
+        "title": "Junior Cloud Developer",
+        "description": "This is a synthetic sample listing for a Junior Cloud Developer role in the Cloud / DevOps domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Docker, AWS, Git. Additional preferred skills include Jenkins. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Docker",
+            "AWS",
+            "Git"
+        ],
+        "preferred_skills": [
+            "Jenkins"
+        ],
+        "location": "Noida",
+        "work_mode": "Hybrid",
+        "salary_min": 500000,
+        "salary_max": 1000000
+    },
+    {
+        "external_id": "SAMPLE-0092",
+        "company": "Vertex Sample Technologies 092",
+        "title": "Software Engineer",
+        "description": "This is a synthetic sample listing for a Software Engineer role in the Software Engineering domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Git, Java, Python, C++. Additional preferred skills include Linux, Docker. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Git",
+            "Java",
+            "Python",
+            "C++"
+        ],
+        "preferred_skills": [
+            "Linux",
+            "Docker"
+        ],
+        "location": "Gurugram",
+        "work_mode": "Hybrid",
+        "salary_min": 400000,
+        "salary_max": 900000
+    },
+    {
+        "external_id": "SAMPLE-0093",
+        "company": "CoreStack Sample Systems 093",
+        "title": "Web Application Developer",
+        "description": "This is a synthetic sample listing for a Web Application Developer role in the Full Stack Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Express, React, HTML, Node.js, CSS. Additional preferred skills include TypeScript. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Express",
+            "React",
+            "HTML",
+            "Node.js",
+            "CSS"
+        ],
+        "preferred_skills": [
+            "TypeScript"
+        ],
+        "location": "Delhi NCR",
+        "work_mode": "Hybrid",
+        "salary_min": 600000,
+        "salary_max": 1000000
+    },
+    {
+        "external_id": "SAMPLE-0094",
+        "company": "NextWave Sample Technologies 094",
+        "title": "Junior AI Developer",
+        "description": "This is a synthetic sample listing for a Junior AI Developer role in the AI / ML Engineering domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Scikit-learn, Pandas, Python, NumPy. Additional preferred skills include RAG. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Scikit-learn",
+            "Pandas",
+            "Python",
+            "NumPy"
+        ],
+        "preferred_skills": [
+            "RAG"
+        ],
+        "location": "Gurugram",
+        "work_mode": "Hybrid",
+        "salary_min": 1100000,
+        "salary_max": 1400000
+    },
+    {
+        "external_id": "SAMPLE-0095",
+        "company": "Vertex Sample Technologies 095",
+        "title": "Junior Data Scientist",
+        "description": "This is a synthetic sample listing for a Junior Data Scientist role in the Data Engineering / Analytics domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Python, Pandas, SQL, Excel. Additional preferred skills include Tableau, Power BI. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Python",
+            "Pandas",
+            "SQL",
+            "Excel"
+        ],
+        "preferred_skills": [
+            "Tableau",
+            "Power BI"
+        ],
+        "location": "Hyderabad",
+        "work_mode": "Remote",
+        "salary_min": 1100000,
+        "salary_max": 1300000
+    },
+    {
+        "external_id": "SAMPLE-0096",
+        "company": "QuantumLeaf Sample Innovations 096",
+        "title": "Backend Software Engineer",
+        "description": "This is a synthetic sample listing for a Backend Software Engineer role in the Backend Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include PostgreSQL, FastAPI, REST APIs. Additional preferred skills include AWS. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "PostgreSQL",
+            "FastAPI",
+            "REST APIs"
+        ],
+        "preferred_skills": [
+            "AWS"
+        ],
+        "location": "Gurugram",
+        "work_mode": "Hybrid",
+        "salary_min": 900000,
+        "salary_max": 1100000
+    },
+    {
+        "external_id": "SAMPLE-0097",
+        "company": "BrightPath Sample Analytics 097",
+        "title": "Frontend Developer",
+        "description": "This is a synthetic sample listing for a Frontend Developer role in the Frontend Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include TypeScript, HTML, JavaScript, React. Additional preferred skills include Tailwind CSS. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "TypeScript",
+            "HTML",
+            "JavaScript",
+            "React"
+        ],
+        "preferred_skills": [
+            "Tailwind CSS"
+        ],
+        "location": "Hyderabad",
+        "work_mode": "Hybrid",
+        "salary_min": 1100000,
+        "salary_max": 1400000
+    },
+    {
+        "external_id": "SAMPLE-0098",
+        "company": "Pinnacle Sample Digital 098",
+        "title": "Junior Cloud Developer",
+        "description": "This is a synthetic sample listing for a Junior Cloud Developer role in the Cloud / DevOps domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Git, Docker, AWS. Additional preferred skills include Jenkins. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Git",
+            "Docker",
+            "AWS"
+        ],
+        "preferred_skills": [
+            "Jenkins"
+        ],
+        "location": "Mumbai",
+        "work_mode": "Hybrid",
+        "salary_min": 800000,
+        "salary_max": 1000000
+    },
+    {
+        "external_id": "SAMPLE-0099",
+        "company": "QuantumLeaf Sample Innovations 099",
+        "title": "Associate Software Engineer",
+        "description": "This is a synthetic sample listing for a Associate Software Engineer role in the Software Engineering domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Python, Java, Git, C++. Additional preferred skills include Docker, REST APIs. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Python",
+            "Java",
+            "Git",
+            "C++"
+        ],
+        "preferred_skills": [
+            "Docker",
+            "REST APIs"
+        ],
+        "location": "Pune",
+        "work_mode": "Hybrid",
+        "salary_min": 400000,
+        "salary_max": 600000
+    },
+    {
+        "external_id": "SAMPLE-0100",
+        "company": "Vertex Sample Technologies 100",
+        "title": "Web Application Developer",
+        "description": "This is a synthetic sample listing for a Web Application Developer role in the Full Stack Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include JavaScript, Node.js, HTML, MongoDB. Additional preferred skills include TypeScript. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "JavaScript",
+            "Node.js",
+            "HTML",
+            "MongoDB"
+        ],
+        "preferred_skills": [
+            "TypeScript"
+        ],
+        "location": "Bengaluru",
+        "work_mode": "On-site",
+        "salary_min": 600000,
+        "salary_max": 900000
+    },
+    {
+        "external_id": "SAMPLE-0101",
+        "company": "Pinnacle Sample Digital 101",
+        "title": "Junior AI Developer",
+        "description": "This is a synthetic sample listing for a Junior AI Developer role in the AI / ML Engineering domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Pandas, Scikit-learn, NumPy, Machine Learning. Additional preferred skills include LLM, PyTorch. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Pandas",
+            "Scikit-learn",
+            "NumPy",
+            "Machine Learning"
+        ],
+        "preferred_skills": [
+            "LLM",
+            "PyTorch"
+        ],
+        "location": "Gurugram",
+        "work_mode": "Remote",
+        "salary_min": 500000,
+        "salary_max": 900000
+    },
+    {
+        "external_id": "SAMPLE-0102",
+        "company": "Pinnacle Sample Digital 102",
+        "title": "Junior Data Scientist",
+        "description": "This is a synthetic sample listing for a Junior Data Scientist role in the Data Engineering / Analytics domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Pandas, Python, Excel, SQL, Data Analysis. Additional preferred skills include Power BI. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Pandas",
+            "Python",
+            "Excel",
+            "SQL",
+            "Data Analysis"
+        ],
+        "preferred_skills": [
+            "Power BI"
+        ],
+        "location": "Mumbai",
+        "work_mode": "Hybrid",
+        "salary_min": 800000,
+        "salary_max": 1100000
+    },
+    {
+        "external_id": "SAMPLE-0103",
+        "company": "BrightPath Sample Analytics 103",
+        "title": "API Developer",
+        "description": "This is a synthetic sample listing for a API Developer role in the Backend Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Python, SQL, PostgreSQL. Additional preferred skills include Redis, AWS. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Python",
+            "SQL",
+            "PostgreSQL"
+        ],
+        "preferred_skills": [
+            "Redis",
+            "AWS"
+        ],
+        "location": "Pune",
+        "work_mode": "On-site",
+        "salary_min": 1000000,
+        "salary_max": 1600000
+    },
+    {
+        "external_id": "SAMPLE-0104",
+        "company": "QuantumLeaf Sample Innovations 104",
+        "title": "UI Engineer",
+        "description": "This is a synthetic sample listing for a UI Engineer role in the Frontend Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include CSS, React, JavaScript. Additional preferred skills include Figma. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "CSS",
+            "React",
+            "JavaScript"
+        ],
+        "preferred_skills": [
+            "Figma"
+        ],
+        "location": "Gurugram",
+        "work_mode": "On-site",
+        "salary_min": 500000,
+        "salary_max": 900000
+    },
+    {
+        "external_id": "SAMPLE-0105",
+        "company": "Vertex Sample Technologies 105",
+        "title": "Infrastructure Engineer",
+        "description": "This is a synthetic sample listing for a Infrastructure Engineer role in the Cloud / DevOps domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Linux, AWS, CI/CD, Docker. Additional preferred skills include Jenkins. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Linux",
+            "AWS",
+            "CI/CD",
+            "Docker"
+        ],
+        "preferred_skills": [
+            "Jenkins"
+        ],
+        "location": "Hyderabad",
+        "work_mode": "Hybrid",
+        "salary_min": 1100000,
+        "salary_max": 1500000
+    },
+    {
+        "external_id": "SAMPLE-0106",
+        "company": "BrightPath Sample Analytics 106",
+        "title": "Junior Software Engineer",
+        "description": "This is a synthetic sample listing for a Junior Software Engineer role in the Software Engineering domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Git, SQL, Python, Java. Additional preferred skills include REST APIs, Linux. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Git",
+            "SQL",
+            "Python",
+            "Java"
+        ],
+        "preferred_skills": [
+            "REST APIs",
+            "Linux"
+        ],
+        "location": "Mumbai",
+        "work_mode": "Remote",
+        "salary_min": 700000,
+        "salary_max": 1100000
+    },
+    {
+        "external_id": "SAMPLE-0107",
+        "company": "BlueOrbit Sample Labs 107",
+        "title": "Full Stack Developer",
+        "description": "This is a synthetic sample listing for a Full Stack Developer role in the Full Stack Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include MongoDB, JavaScript, Node.js, CSS, Express. Additional preferred skills include TypeScript. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "MongoDB",
+            "JavaScript",
+            "Node.js",
+            "CSS",
+            "Express"
+        ],
+        "preferred_skills": [
+            "TypeScript"
+        ],
+        "location": "Chennai",
+        "work_mode": "Remote",
+        "salary_min": 500000,
+        "salary_max": 800000
+    },
+    {
+        "external_id": "SAMPLE-0108",
+        "company": "NextWave Sample Technologies 108",
+        "title": "Machine Learning Engineer",
+        "description": "This is a synthetic sample listing for a Machine Learning Engineer role in the AI / ML Engineering domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Python, Machine Learning, NumPy, Pandas, Scikit-learn. Additional preferred skills include LLM, RAG. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Python",
+            "Machine Learning",
+            "NumPy",
+            "Pandas",
+            "Scikit-learn"
+        ],
+        "preferred_skills": [
+            "LLM",
+            "RAG"
+        ],
+        "location": "Noida",
+        "work_mode": "Remote",
+        "salary_min": 900000,
+        "salary_max": 1200000
+    },
+    {
+        "external_id": "SAMPLE-0109",
+        "company": "CloudSpring Sample Software 109",
+        "title": "Junior Data Scientist",
+        "description": "This is a synthetic sample listing for a Junior Data Scientist role in the Data Engineering / Analytics domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Pandas, Data Analysis, Excel, Python, SQL. Additional preferred skills include Tableau. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Pandas",
+            "Data Analysis",
+            "Excel",
+            "Python",
+            "SQL"
+        ],
+        "preferred_skills": [
+            "Tableau"
+        ],
+        "location": "Bengaluru",
+        "work_mode": "Remote",
+        "salary_min": 1100000,
+        "salary_max": 1600000
+    },
+    {
+        "external_id": "SAMPLE-0110",
+        "company": "BlueOrbit Sample Labs 110",
+        "title": "API Developer",
+        "description": "This is a synthetic sample listing for a API Developer role in the Backend Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Python, SQL, FastAPI. Additional preferred skills include Docker. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Python",
+            "SQL",
+            "FastAPI"
+        ],
+        "preferred_skills": [
+            "Docker"
+        ],
+        "location": "Noida",
+        "work_mode": "On-site",
+        "salary_min": 700000,
+        "salary_max": 1100000
+    },
+    {
+        "external_id": "SAMPLE-0111",
+        "company": "BrightPath Sample Analytics 111",
+        "title": "Frontend Developer",
+        "description": "This is a synthetic sample listing for a Frontend Developer role in the Frontend Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include React, HTML, CSS, TypeScript. Additional preferred skills include Tailwind CSS. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "React",
+            "HTML",
+            "CSS",
+            "TypeScript"
+        ],
+        "preferred_skills": [
+            "Tailwind CSS"
+        ],
+        "location": "Noida",
+        "work_mode": "On-site",
+        "salary_min": 700000,
+        "salary_max": 1200000
+    },
+    {
+        "external_id": "SAMPLE-0112",
+        "company": "BrightPath Sample Analytics 112",
+        "title": "DevOps Engineer",
+        "description": "This is a synthetic sample listing for a DevOps Engineer role in the Cloud / DevOps domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Git, CI/CD, Docker, AWS. Additional preferred skills include Jenkins, Kubernetes. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Git",
+            "CI/CD",
+            "Docker",
+            "AWS"
+        ],
+        "preferred_skills": [
+            "Jenkins",
+            "Kubernetes"
+        ],
+        "location": "Delhi NCR",
+        "work_mode": "Remote",
+        "salary_min": 900000,
+        "salary_max": 1100000
+    },
+    {
+        "external_id": "SAMPLE-0113",
+        "company": "QuantumLeaf Sample Innovations 113",
+        "title": "Software Development Engineer",
+        "description": "This is a synthetic sample listing for a Software Development Engineer role in the Software Engineering domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include C++, Git, Java, SQL. Additional preferred skills include REST APIs. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "C++",
+            "Git",
+            "Java",
+            "SQL"
+        ],
+        "preferred_skills": [
+            "REST APIs"
+        ],
+        "location": "Chennai",
+        "work_mode": "On-site",
+        "salary_min": 600000,
+        "salary_max": 1000000
+    },
+    {
+        "external_id": "SAMPLE-0114",
+        "company": "CloudSpring Sample Software 114",
+        "title": "MERN Stack Developer",
+        "description": "This is a synthetic sample listing for a MERN Stack Developer role in the Full Stack Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include HTML, React, Node.js, Express, MongoDB. Additional preferred skills include TypeScript, Redis. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "HTML",
+            "React",
+            "Node.js",
+            "Express",
+            "MongoDB"
+        ],
+        "preferred_skills": [
+            "TypeScript",
+            "Redis"
+        ],
+        "location": "Delhi NCR",
+        "work_mode": "Remote",
+        "salary_min": 1000000,
+        "salary_max": 1600000
+    },
+    {
+        "external_id": "SAMPLE-0115",
+        "company": "Vertex Sample Technologies 115",
+        "title": "Junior AI Developer",
+        "description": "This is a synthetic sample listing for a Junior AI Developer role in the AI / ML Engineering domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Machine Learning, NumPy, Scikit-learn. Additional preferred skills include TensorFlow. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Machine Learning",
+            "NumPy",
+            "Scikit-learn"
+        ],
+        "preferred_skills": [
+            "TensorFlow"
+        ],
+        "location": "Hyderabad",
+        "work_mode": "Hybrid",
+        "salary_min": 600000,
+        "salary_max": 900000
+    },
+    {
+        "external_id": "SAMPLE-0116",
+        "company": "CloudSpring Sample Software 116",
+        "title": "Data Analyst",
+        "description": "This is a synthetic sample listing for a Data Analyst role in the Data Engineering / Analytics domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Pandas, SQL, Data Analysis, Excel, Python. Additional preferred skills include Power BI. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Pandas",
+            "SQL",
+            "Data Analysis",
+            "Excel",
+            "Python"
+        ],
+        "preferred_skills": [
+            "Power BI"
+        ],
+        "location": "Bengaluru",
+        "work_mode": "Hybrid",
+        "salary_min": 600000,
+        "salary_max": 1100000
+    },
+    {
+        "external_id": "SAMPLE-0117",
+        "company": "CloudSpring Sample Software 117",
+        "title": "Python Backend Engineer",
+        "description": "This is a synthetic sample listing for a Python Backend Engineer role in the Backend Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include REST APIs, PostgreSQL, SQL, FastAPI. Additional preferred skills include AWS. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "REST APIs",
+            "PostgreSQL",
+            "SQL",
+            "FastAPI"
+        ],
+        "preferred_skills": [
+            "AWS"
+        ],
+        "location": "Noida",
+        "work_mode": "Remote",
+        "salary_min": 700000,
+        "salary_max": 1100000
+    },
+    {
+        "external_id": "SAMPLE-0118",
+        "company": "NextWave Sample Technologies 118",
+        "title": "Frontend Software Engineer",
+        "description": "This is a synthetic sample listing for a Frontend Software Engineer role in the Frontend Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include HTML, CSS, TypeScript, JavaScript. Additional preferred skills include Tailwind CSS. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "HTML",
+            "CSS",
+            "TypeScript",
+            "JavaScript"
+        ],
+        "preferred_skills": [
+            "Tailwind CSS"
+        ],
+        "location": "Bengaluru",
+        "work_mode": "On-site",
+        "salary_min": 600000,
+        "salary_max": 1000000
+    },
+    {
+        "external_id": "SAMPLE-0119",
+        "company": "CloudSpring Sample Software 119",
+        "title": "Junior Cloud Developer",
+        "description": "This is a synthetic sample listing for a Junior Cloud Developer role in the Cloud / DevOps domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Linux, CI/CD, Docker, AWS, Git. Additional preferred skills include Terraform, Kubernetes. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Linux",
+            "CI/CD",
+            "Docker",
+            "AWS",
+            "Git"
+        ],
+        "preferred_skills": [
+            "Terraform",
+            "Kubernetes"
+        ],
+        "location": "Pune",
+        "work_mode": "Hybrid",
+        "salary_min": 1000000,
+        "salary_max": 1200000
+    },
+    {
+        "external_id": "SAMPLE-0120",
+        "company": "CloudSpring Sample Software 120",
+        "title": "Software Engineer",
+        "description": "This is a synthetic sample listing for a Software Engineer role in the Software Engineering domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Python, SQL, C++, Data Structures. Additional preferred skills include Docker, Linux. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Python",
+            "SQL",
+            "C++",
+            "Data Structures"
+        ],
+        "preferred_skills": [
+            "Docker",
+            "Linux"
+        ],
+        "location": "Delhi NCR",
+        "work_mode": "Remote",
+        "salary_min": 700000,
+        "salary_max": 900000
+    },
+    {
+        "external_id": "SAMPLE-0121",
+        "company": "Northstar Sample Systems 121",
+        "title": "MERN Stack Developer",
+        "description": "This is a synthetic sample listing for a MERN Stack Developer role in the Full Stack Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include React, Node.js, Express. Additional preferred skills include Redis. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "React",
+            "Node.js",
+            "Express"
+        ],
+        "preferred_skills": [
+            "Redis"
+        ],
+        "location": "Bengaluru",
+        "work_mode": "Remote",
+        "salary_min": 1100000,
+        "salary_max": 1600000
+    },
+    {
+        "external_id": "SAMPLE-0122",
+        "company": "CoreStack Sample Systems 122",
+        "title": "Junior AI Developer",
+        "description": "This is a synthetic sample listing for a Junior AI Developer role in the AI / ML Engineering domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Machine Learning, Pandas, Python. Additional preferred skills include TensorFlow, RAG. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Machine Learning",
+            "Pandas",
+            "Python"
+        ],
+        "preferred_skills": [
+            "TensorFlow",
+            "RAG"
+        ],
+        "location": "Pune",
+        "work_mode": "Hybrid",
+        "salary_min": 500000,
+        "salary_max": 700000
+    },
+    {
+        "external_id": "SAMPLE-0123",
+        "company": "Northstar Sample Systems 123",
+        "title": "Junior Data Scientist",
+        "description": "This is a synthetic sample listing for a Junior Data Scientist role in the Data Engineering / Analytics domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Python, Excel, Pandas. Additional preferred skills include Apache Spark. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Python",
+            "Excel",
+            "Pandas"
+        ],
+        "preferred_skills": [
+            "Apache Spark"
+        ],
+        "location": "Chennai",
+        "work_mode": "Hybrid",
+        "salary_min": 700000,
+        "salary_max": 1000000
+    },
+    {
+        "external_id": "SAMPLE-0124",
+        "company": "NextWave Sample Technologies 124",
+        "title": "API Developer",
+        "description": "This is a synthetic sample listing for a API Developer role in the Backend Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include REST APIs, SQL, Python. Additional preferred skills include AWS. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "REST APIs",
+            "SQL",
+            "Python"
+        ],
+        "preferred_skills": [
+            "AWS"
+        ],
+        "location": "Bengaluru",
+        "work_mode": "Hybrid",
+        "salary_min": 900000,
+        "salary_max": 1100000
+    },
+    {
+        "external_id": "SAMPLE-0125",
+        "company": "Northstar Sample Systems 125",
+        "title": "Frontend Developer",
+        "description": "This is a synthetic sample listing for a Frontend Developer role in the Frontend Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include CSS, HTML, JavaScript, React, TypeScript. Additional preferred skills include Figma. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "CSS",
+            "HTML",
+            "JavaScript",
+            "React",
+            "TypeScript"
+        ],
+        "preferred_skills": [
+            "Figma"
+        ],
+        "location": "Delhi NCR",
+        "work_mode": "Remote",
+        "salary_min": 700000,
+        "salary_max": 900000
+    },
+    {
+        "external_id": "SAMPLE-0126",
+        "company": "NovaBridge Sample Solutions 126",
+        "title": "Junior Cloud Developer",
+        "description": "This is a synthetic sample listing for a Junior Cloud Developer role in the Cloud / DevOps domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Git, Docker, CI/CD, AWS, Linux. Additional preferred skills include Kubernetes. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Git",
+            "Docker",
+            "CI/CD",
+            "AWS",
+            "Linux"
+        ],
+        "preferred_skills": [
+            "Kubernetes"
+        ],
+        "location": "Bengaluru",
+        "work_mode": "Hybrid",
+        "salary_min": 500000,
+        "salary_max": 1000000
+    },
+    {
+        "external_id": "SAMPLE-0127",
+        "company": "CloudSpring Sample Software 127",
+        "title": "Software Engineer",
+        "description": "This is a synthetic sample listing for a Software Engineer role in the Software Engineering domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Python, C++, Git. Additional preferred skills include REST APIs, Linux. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Python",
+            "C++",
+            "Git"
+        ],
+        "preferred_skills": [
+            "REST APIs",
+            "Linux"
+        ],
+        "location": "Pune",
+        "work_mode": "Hybrid",
+        "salary_min": 800000,
+        "salary_max": 1000000
+    },
+    {
+        "external_id": "SAMPLE-0128",
+        "company": "NextWave Sample Technologies 128",
+        "title": "Full Stack Developer",
+        "description": "This is a synthetic sample listing for a Full Stack Developer role in the Full Stack Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Node.js, CSS, React, HTML, JavaScript. Additional preferred skills include Redis, Tailwind CSS. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Node.js",
+            "CSS",
+            "React",
+            "HTML",
+            "JavaScript"
+        ],
+        "preferred_skills": [
+            "Redis",
+            "Tailwind CSS"
+        ],
+        "location": "Mumbai",
+        "work_mode": "Hybrid",
+        "salary_min": 1000000,
+        "salary_max": 1400000
+    },
+    {
+        "external_id": "SAMPLE-0129",
+        "company": "CloudSpring Sample Software 129",
+        "title": "Junior AI Developer",
+        "description": "This is a synthetic sample listing for a Junior AI Developer role in the AI / ML Engineering domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include NumPy, Python, Scikit-learn, Machine Learning, Pandas. Additional preferred skills include TensorFlow, LLM. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "NumPy",
+            "Python",
+            "Scikit-learn",
+            "Machine Learning",
+            "Pandas"
+        ],
+        "preferred_skills": [
+            "TensorFlow",
+            "LLM"
+        ],
+        "location": "Hyderabad",
+        "work_mode": "Remote",
+        "salary_min": 800000,
+        "salary_max": 1200000
+    },
+    {
+        "external_id": "SAMPLE-0130",
+        "company": "Northstar Sample Systems 130",
+        "title": "Business Intelligence Analyst",
+        "description": "This is a synthetic sample listing for a Business Intelligence Analyst role in the Data Engineering / Analytics domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Excel, Data Analysis, Python, SQL. Additional preferred skills include Tableau, Power BI. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Excel",
+            "Data Analysis",
+            "Python",
+            "SQL"
+        ],
+        "preferred_skills": [
+            "Tableau",
+            "Power BI"
+        ],
+        "location": "Gurugram",
+        "work_mode": "Hybrid",
+        "salary_min": 900000,
+        "salary_max": 1500000
+    },
+    {
+        "external_id": "SAMPLE-0131",
+        "company": "NovaBridge Sample Solutions 131",
+        "title": "Backend Developer",
+        "description": "This is a synthetic sample listing for a Backend Developer role in the Backend Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include SQL, PostgreSQL, REST APIs, Python, FastAPI. Additional preferred skills include AWS. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "SQL",
+            "PostgreSQL",
+            "REST APIs",
+            "Python",
+            "FastAPI"
+        ],
+        "preferred_skills": [
+            "AWS"
+        ],
+        "location": "Mumbai",
+        "work_mode": "Remote",
+        "salary_min": 1100000,
+        "salary_max": 1300000
+    },
+    {
+        "external_id": "SAMPLE-0132",
+        "company": "CloudSpring Sample Software 132",
+        "title": "UI Engineer",
+        "description": "This is a synthetic sample listing for a UI Engineer role in the Frontend Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include CSS, React, HTML, TypeScript. Additional preferred skills include Figma, Next.js. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "CSS",
+            "React",
+            "HTML",
+            "TypeScript"
+        ],
+        "preferred_skills": [
+            "Figma",
+            "Next.js"
+        ],
+        "location": "Mumbai",
+        "work_mode": "On-site",
+        "salary_min": 1100000,
+        "salary_max": 1300000
+    },
+    {
+        "external_id": "SAMPLE-0133",
+        "company": "Pinnacle Sample Digital 133",
+        "title": "Infrastructure Engineer",
+        "description": "This is a synthetic sample listing for a Infrastructure Engineer role in the Cloud / DevOps domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Git, Docker, Linux, CI/CD. Additional preferred skills include Terraform. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Git",
+            "Docker",
+            "Linux",
+            "CI/CD"
+        ],
+        "preferred_skills": [
+            "Terraform"
+        ],
+        "location": "Hyderabad",
+        "work_mode": "Hybrid",
+        "salary_min": 1000000,
+        "salary_max": 1600000
+    },
+    {
+        "external_id": "SAMPLE-0134",
+        "company": "NextWave Sample Technologies 134",
+        "title": "Software Development Engineer",
+        "description": "This is a synthetic sample listing for a Software Development Engineer role in the Software Engineering domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Git, C++, SQL. Additional preferred skills include Docker. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Git",
+            "C++",
+            "SQL"
+        ],
+        "preferred_skills": [
+            "Docker"
+        ],
+        "location": "Noida",
+        "work_mode": "Remote",
+        "salary_min": 600000,
+        "salary_max": 800000
+    },
+    {
+        "external_id": "SAMPLE-0135",
+        "company": "NovaBridge Sample Solutions 135",
+        "title": "Full Stack Developer",
+        "description": "This is a synthetic sample listing for a Full Stack Developer role in the Full Stack Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include CSS, Node.js, HTML, React, MongoDB. Additional preferred skills include Tailwind CSS, TypeScript. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "CSS",
+            "Node.js",
+            "HTML",
+            "React",
+            "MongoDB"
+        ],
+        "preferred_skills": [
+            "Tailwind CSS",
+            "TypeScript"
+        ],
+        "location": "Pune",
+        "work_mode": "Remote",
+        "salary_min": 600000,
+        "salary_max": 1000000
+    },
+    {
+        "external_id": "SAMPLE-0136",
+        "company": "Pinnacle Sample Digital 136",
+        "title": "Machine Learning Engineer",
+        "description": "This is a synthetic sample listing for a Machine Learning Engineer role in the AI / ML Engineering domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Pandas, Python, Machine Learning. Additional preferred skills include RAG, LLM. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Pandas",
+            "Python",
+            "Machine Learning"
+        ],
+        "preferred_skills": [
+            "RAG",
+            "LLM"
+        ],
+        "location": "Hyderabad",
+        "work_mode": "Remote",
+        "salary_min": 600000,
+        "salary_max": 1200000
+    },
+    {
+        "external_id": "SAMPLE-0137",
+        "company": "BrightPath Sample Analytics 137",
+        "title": "Junior Data Scientist",
+        "description": "This is a synthetic sample listing for a Junior Data Scientist role in the Data Engineering / Analytics domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Excel, Data Analysis, SQL, Python, Pandas. Additional preferred skills include Apache Spark, Power BI. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Excel",
+            "Data Analysis",
+            "SQL",
+            "Python",
+            "Pandas"
+        ],
+        "preferred_skills": [
+            "Apache Spark",
+            "Power BI"
+        ],
+        "location": "Delhi NCR",
+        "work_mode": "Remote",
+        "salary_min": 1100000,
+        "salary_max": 1600000
+    },
+    {
+        "external_id": "SAMPLE-0138",
+        "company": "NovaBridge Sample Solutions 138",
+        "title": "Python Backend Engineer",
+        "description": "This is a synthetic sample listing for a Python Backend Engineer role in the Backend Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include SQL, Python, REST APIs. Additional preferred skills include Docker. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "SQL",
+            "Python",
+            "REST APIs"
+        ],
+        "preferred_skills": [
+            "Docker"
+        ],
+        "location": "Delhi NCR",
+        "work_mode": "On-site",
+        "salary_min": 600000,
+        "salary_max": 900000
+    },
+    {
+        "external_id": "SAMPLE-0139",
+        "company": "BlueOrbit Sample Labs 139",
+        "title": "UI Engineer",
+        "description": "This is a synthetic sample listing for a UI Engineer role in the Frontend Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include HTML, React, JavaScript, CSS, TypeScript. Additional preferred skills include Next.js. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "HTML",
+            "React",
+            "JavaScript",
+            "CSS",
+            "TypeScript"
+        ],
+        "preferred_skills": [
+            "Next.js"
+        ],
+        "location": "Hyderabad",
+        "work_mode": "On-site",
+        "salary_min": 800000,
+        "salary_max": 1400000
+    },
+    {
+        "external_id": "SAMPLE-0140",
+        "company": "NovaBridge Sample Solutions 140",
+        "title": "DevOps Engineer",
+        "description": "This is a synthetic sample listing for a DevOps Engineer role in the Cloud / DevOps domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include CI/CD, Git, AWS. Additional preferred skills include Kubernetes. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "CI/CD",
+            "Git",
+            "AWS"
+        ],
+        "preferred_skills": [
+            "Kubernetes"
+        ],
+        "location": "Chennai",
+        "work_mode": "On-site",
+        "salary_min": 500000,
+        "salary_max": 700000
+    },
+    {
+        "external_id": "SAMPLE-0141",
+        "company": "Northstar Sample Systems 141",
+        "title": "Software Development Engineer",
+        "description": "This is a synthetic sample listing for a Software Development Engineer role in the Software Engineering domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Data Structures, Python, SQL, C++, Java. Additional preferred skills include Linux, Docker. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Data Structures",
+            "Python",
+            "SQL",
+            "C++",
+            "Java"
+        ],
+        "preferred_skills": [
+            "Linux",
+            "Docker"
+        ],
+        "location": "Noida",
+        "work_mode": "Remote",
+        "salary_min": 1000000,
+        "salary_max": 1400000
+    },
+    {
+        "external_id": "SAMPLE-0142",
+        "company": "BlueOrbit Sample Labs 142",
+        "title": "MERN Stack Developer",
+        "description": "This is a synthetic sample listing for a MERN Stack Developer role in the Full Stack Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Express, CSS, HTML, JavaScript. Additional preferred skills include Redis, TypeScript. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Express",
+            "CSS",
+            "HTML",
+            "JavaScript"
+        ],
+        "preferred_skills": [
+            "Redis",
+            "TypeScript"
+        ],
+        "location": "Delhi NCR",
+        "work_mode": "Hybrid",
+        "salary_min": 900000,
+        "salary_max": 1300000
+    },
+    {
+        "external_id": "SAMPLE-0143",
+        "company": "Northstar Sample Systems 143",
+        "title": "Junior AI Developer",
+        "description": "This is a synthetic sample listing for a Junior AI Developer role in the AI / ML Engineering domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Scikit-learn, Python, Machine Learning, Pandas, NumPy. Additional preferred skills include LLM. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Scikit-learn",
+            "Python",
+            "Machine Learning",
+            "Pandas",
+            "NumPy"
+        ],
+        "preferred_skills": [
+            "LLM"
+        ],
+        "location": "Mumbai",
+        "work_mode": "Remote",
+        "salary_min": 1100000,
+        "salary_max": 1400000
+    },
+    {
+        "external_id": "SAMPLE-0144",
+        "company": "NextWave Sample Technologies 144",
+        "title": "Business Intelligence Analyst",
+        "description": "This is a synthetic sample listing for a Business Intelligence Analyst role in the Data Engineering / Analytics domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Data Analysis, Excel, Python, Pandas. Additional preferred skills include Apache Spark, Tableau. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Data Analysis",
+            "Excel",
+            "Python",
+            "Pandas"
+        ],
+        "preferred_skills": [
+            "Apache Spark",
+            "Tableau"
+        ],
+        "location": "Noida",
+        "work_mode": "On-site",
+        "salary_min": 700000,
+        "salary_max": 1000000
+    },
+    {
+        "external_id": "SAMPLE-0145",
+        "company": "NextWave Sample Technologies 145",
+        "title": "Backend Software Engineer",
+        "description": "This is a synthetic sample listing for a Backend Software Engineer role in the Backend Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include SQL, Python, REST APIs, FastAPI. Additional preferred skills include Redis, AWS. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "SQL",
+            "Python",
+            "REST APIs",
+            "FastAPI"
+        ],
+        "preferred_skills": [
+            "Redis",
+            "AWS"
+        ],
+        "location": "Bengaluru",
+        "work_mode": "Hybrid",
+        "salary_min": 900000,
+        "salary_max": 1100000
+    },
+    {
+        "external_id": "SAMPLE-0146",
+        "company": "QuantumLeaf Sample Innovations 146",
+        "title": "Frontend Software Engineer",
+        "description": "This is a synthetic sample listing for a Frontend Software Engineer role in the Frontend Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include TypeScript, React, CSS, JavaScript. Additional preferred skills include Figma. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "TypeScript",
+            "React",
+            "CSS",
+            "JavaScript"
+        ],
+        "preferred_skills": [
+            "Figma"
+        ],
+        "location": "Delhi NCR",
+        "work_mode": "Remote",
+        "salary_min": 900000,
+        "salary_max": 1400000
+    },
+    {
+        "external_id": "SAMPLE-0147",
+        "company": "Vertex Sample Technologies 147",
+        "title": "Cloud Engineer",
+        "description": "This is a synthetic sample listing for a Cloud Engineer role in the Cloud / DevOps domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include CI/CD, Docker, AWS, Git, Linux. Additional preferred skills include Jenkins, Terraform. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "CI/CD",
+            "Docker",
+            "AWS",
+            "Git",
+            "Linux"
+        ],
+        "preferred_skills": [
+            "Jenkins",
+            "Terraform"
+        ],
+        "location": "Hyderabad",
+        "work_mode": "Remote",
+        "salary_min": 800000,
+        "salary_max": 1400000
+    },
+    {
+        "external_id": "SAMPLE-0148",
+        "company": "Northstar Sample Systems 148",
+        "title": "Software Development Engineer",
+        "description": "This is a synthetic sample listing for a Software Development Engineer role in the Software Engineering domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include C++, Git, Data Structures, Python. Additional preferred skills include REST APIs. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "C++",
+            "Git",
+            "Data Structures",
+            "Python"
+        ],
+        "preferred_skills": [
+            "REST APIs"
+        ],
+        "location": "Bengaluru",
+        "work_mode": "Remote",
+        "salary_min": 1000000,
+        "salary_max": 1600000
+    },
+    {
+        "external_id": "SAMPLE-0149",
+        "company": "Pinnacle Sample Digital 149",
+        "title": "MERN Stack Developer",
+        "description": "This is a synthetic sample listing for a MERN Stack Developer role in the Full Stack Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Node.js, Express, MongoDB, HTML, React. Additional preferred skills include Tailwind CSS. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Node.js",
+            "Express",
+            "MongoDB",
+            "HTML",
+            "React"
+        ],
+        "preferred_skills": [
+            "Tailwind CSS"
+        ],
+        "location": "Gurugram",
+        "work_mode": "On-site",
+        "salary_min": 900000,
+        "salary_max": 1200000
+    },
+    {
+        "external_id": "SAMPLE-0150",
+        "company": "Pinnacle Sample Digital 150",
+        "title": "Junior AI Developer",
+        "description": "This is a synthetic sample listing for a Junior AI Developer role in the AI / ML Engineering domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Scikit-learn, Pandas, NumPy, Machine Learning, Python. Additional preferred skills include LLM. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Scikit-learn",
+            "Pandas",
+            "NumPy",
+            "Machine Learning",
+            "Python"
+        ],
+        "preferred_skills": [
+            "LLM"
+        ],
+        "location": "Gurugram",
+        "work_mode": "On-site",
+        "salary_min": 900000,
+        "salary_max": 1100000
+    },
+    {
+        "external_id": "SAMPLE-0151",
+        "company": "Vertex Sample Technologies 151",
+        "title": "Data Analyst",
+        "description": "This is a synthetic sample listing for a Data Analyst role in the Data Engineering / Analytics domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Excel, Pandas, Data Analysis, Python, SQL. Additional preferred skills include Power BI, Tableau. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Excel",
+            "Pandas",
+            "Data Analysis",
+            "Python",
+            "SQL"
+        ],
+        "preferred_skills": [
+            "Power BI",
+            "Tableau"
+        ],
+        "location": "Bengaluru",
+        "work_mode": "On-site",
+        "salary_min": 600000,
+        "salary_max": 900000
+    },
+    {
+        "external_id": "SAMPLE-0152",
+        "company": "Northstar Sample Systems 152",
+        "title": "Python Backend Engineer",
+        "description": "This is a synthetic sample listing for a Python Backend Engineer role in the Backend Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include SQL, PostgreSQL, FastAPI. Additional preferred skills include Docker. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "SQL",
+            "PostgreSQL",
+            "FastAPI"
+        ],
+        "preferred_skills": [
+            "Docker"
+        ],
+        "location": "Noida",
+        "work_mode": "On-site",
+        "salary_min": 700000,
+        "salary_max": 1200000
+    },
+    {
+        "external_id": "SAMPLE-0153",
+        "company": "Pinnacle Sample Digital 153",
+        "title": "React Developer",
+        "description": "This is a synthetic sample listing for a React Developer role in the Frontend Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include JavaScript, HTML, CSS, TypeScript, React. Additional preferred skills include Tailwind CSS, Figma. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "JavaScript",
+            "HTML",
+            "CSS",
+            "TypeScript",
+            "React"
+        ],
+        "preferred_skills": [
+            "Tailwind CSS",
+            "Figma"
+        ],
+        "location": "Delhi NCR",
+        "work_mode": "On-site",
+        "salary_min": 900000,
+        "salary_max": 1500000
+    },
+    {
+        "external_id": "SAMPLE-0154",
+        "company": "NextWave Sample Technologies 154",
+        "title": "Infrastructure Engineer",
+        "description": "This is a synthetic sample listing for a Infrastructure Engineer role in the Cloud / DevOps domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Docker, Git, AWS. Additional preferred skills include Kubernetes, Terraform. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Docker",
+            "Git",
+            "AWS"
+        ],
+        "preferred_skills": [
+            "Kubernetes",
+            "Terraform"
+        ],
+        "location": "Noida",
+        "work_mode": "Hybrid",
+        "salary_min": 800000,
+        "salary_max": 1100000
+    },
+    {
+        "external_id": "SAMPLE-0155",
+        "company": "Vertex Sample Technologies 155",
+        "title": "Associate Software Engineer",
+        "description": "This is a synthetic sample listing for a Associate Software Engineer role in the Software Engineering domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Data Structures, C++, Git, Python, Java. Additional preferred skills include Linux, Docker. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Data Structures",
+            "C++",
+            "Git",
+            "Python",
+            "Java"
+        ],
+        "preferred_skills": [
+            "Linux",
+            "Docker"
+        ],
+        "location": "Chennai",
+        "work_mode": "On-site",
+        "salary_min": 800000,
+        "salary_max": 1000000
+    },
+    {
+        "external_id": "SAMPLE-0156",
+        "company": "Vertex Sample Technologies 156",
+        "title": "Full Stack Engineer",
+        "description": "This is a synthetic sample listing for a Full Stack Engineer role in the Full Stack Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include HTML, Node.js, Express, JavaScript. Additional preferred skills include Redis. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "HTML",
+            "Node.js",
+            "Express",
+            "JavaScript"
+        ],
+        "preferred_skills": [
+            "Redis"
+        ],
+        "location": "Chennai",
+        "work_mode": "Remote",
+        "salary_min": 800000,
+        "salary_max": 1400000
+    },
+    {
+        "external_id": "SAMPLE-0157",
+        "company": "NextWave Sample Technologies 157",
+        "title": "Machine Learning Engineer",
+        "description": "This is a synthetic sample listing for a Machine Learning Engineer role in the AI / ML Engineering domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Python, Machine Learning, NumPy. Additional preferred skills include PyTorch. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Python",
+            "Machine Learning",
+            "NumPy"
+        ],
+        "preferred_skills": [
+            "PyTorch"
+        ],
+        "location": "Delhi NCR",
+        "work_mode": "On-site",
+        "salary_min": 500000,
+        "salary_max": 1000000
+    },
+    {
+        "external_id": "SAMPLE-0158",
+        "company": "Northstar Sample Systems 158",
+        "title": "Data Analyst",
+        "description": "This is a synthetic sample listing for a Data Analyst role in the Data Engineering / Analytics domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include SQL, Python, Pandas, Excel, Data Analysis. Additional preferred skills include Tableau, Power BI. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "SQL",
+            "Python",
+            "Pandas",
+            "Excel",
+            "Data Analysis"
+        ],
+        "preferred_skills": [
+            "Tableau",
+            "Power BI"
+        ],
+        "location": "Chennai",
+        "work_mode": "On-site",
+        "salary_min": 800000,
+        "salary_max": 1200000
+    },
+    {
+        "external_id": "SAMPLE-0159",
+        "company": "Pinnacle Sample Digital 159",
+        "title": "Backend Developer",
+        "description": "This is a synthetic sample listing for a Backend Developer role in the Backend Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include REST APIs, FastAPI, PostgreSQL, Python, SQL. Additional preferred skills include Redis, AWS. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "REST APIs",
+            "FastAPI",
+            "PostgreSQL",
+            "Python",
+            "SQL"
+        ],
+        "preferred_skills": [
+            "Redis",
+            "AWS"
+        ],
+        "location": "Mumbai",
+        "work_mode": "On-site",
+        "salary_min": 1000000,
+        "salary_max": 1500000
+    },
+    {
+        "external_id": "SAMPLE-0160",
+        "company": "NovaBridge Sample Solutions 160",
+        "title": "Frontend Developer",
+        "description": "This is a synthetic sample listing for a Frontend Developer role in the Frontend Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include HTML, React, JavaScript. Additional preferred skills include Figma, Next.js. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "HTML",
+            "React",
+            "JavaScript"
+        ],
+        "preferred_skills": [
+            "Figma",
+            "Next.js"
+        ],
+        "location": "Noida",
+        "work_mode": "Hybrid",
+        "salary_min": 600000,
+        "salary_max": 1200000
+    },
+    {
+        "external_id": "SAMPLE-0161",
+        "company": "CoreStack Sample Systems 161",
+        "title": "Cloud Engineer",
+        "description": "This is a synthetic sample listing for a Cloud Engineer role in the Cloud / DevOps domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Docker, AWS, Git, CI/CD. Additional preferred skills include Kubernetes. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Docker",
+            "AWS",
+            "Git",
+            "CI/CD"
+        ],
+        "preferred_skills": [
+            "Kubernetes"
+        ],
+        "location": "Pune",
+        "work_mode": "Remote",
+        "salary_min": 900000,
+        "salary_max": 1300000
+    },
+    {
+        "external_id": "SAMPLE-0162",
+        "company": "Northstar Sample Systems 162",
+        "title": "Software Development Engineer",
+        "description": "This is a synthetic sample listing for a Software Development Engineer role in the Software Engineering domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Git, C++, Python, Java. Additional preferred skills include Docker. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Git",
+            "C++",
+            "Python",
+            "Java"
+        ],
+        "preferred_skills": [
+            "Docker"
+        ],
+        "location": "Delhi NCR",
+        "work_mode": "Remote",
+        "salary_min": 600000,
+        "salary_max": 1100000
+    },
+    {
+        "external_id": "SAMPLE-0163",
+        "company": "Vertex Sample Technologies 163",
+        "title": "Full Stack Engineer",
+        "description": "This is a synthetic sample listing for a Full Stack Engineer role in the Full Stack Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include JavaScript, Express, Node.js, MongoDB. Additional preferred skills include Redis, TypeScript. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "JavaScript",
+            "Express",
+            "Node.js",
+            "MongoDB"
+        ],
+        "preferred_skills": [
+            "Redis",
+            "TypeScript"
+        ],
+        "location": "Pune",
+        "work_mode": "Remote",
+        "salary_min": 800000,
+        "salary_max": 1200000
+    },
+    {
+        "external_id": "SAMPLE-0164",
+        "company": "BlueOrbit Sample Labs 164",
+        "title": "Applied AI Engineer",
+        "description": "This is a synthetic sample listing for a Applied AI Engineer role in the AI / ML Engineering domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Machine Learning, Pandas, NumPy, Scikit-learn. Additional preferred skills include LLM. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Machine Learning",
+            "Pandas",
+            "NumPy",
+            "Scikit-learn"
+        ],
+        "preferred_skills": [
+            "LLM"
+        ],
+        "location": "Pune",
+        "work_mode": "Remote",
+        "salary_min": 900000,
+        "salary_max": 1500000
+    },
+    {
+        "external_id": "SAMPLE-0165",
+        "company": "NextWave Sample Technologies 165",
+        "title": "Junior Data Scientist",
+        "description": "This is a synthetic sample listing for a Junior Data Scientist role in the Data Engineering / Analytics domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Excel, Pandas, SQL. Additional preferred skills include Apache Spark, Power BI. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Excel",
+            "Pandas",
+            "SQL"
+        ],
+        "preferred_skills": [
+            "Apache Spark",
+            "Power BI"
+        ],
+        "location": "Hyderabad",
+        "work_mode": "On-site",
+        "salary_min": 700000,
+        "salary_max": 1300000
+    },
+    {
+        "external_id": "SAMPLE-0166",
+        "company": "NextWave Sample Technologies 166",
+        "title": "API Developer",
+        "description": "This is a synthetic sample listing for a API Developer role in the Backend Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include REST APIs, Python, SQL. Additional preferred skills include AWS. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "REST APIs",
+            "Python",
+            "SQL"
+        ],
+        "preferred_skills": [
+            "AWS"
+        ],
+        "location": "Delhi NCR",
+        "work_mode": "On-site",
+        "salary_min": 600000,
+        "salary_max": 900000
+    },
+    {
+        "external_id": "SAMPLE-0167",
+        "company": "NextWave Sample Technologies 167",
+        "title": "Frontend Developer",
+        "description": "This is a synthetic sample listing for a Frontend Developer role in the Frontend Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include JavaScript, CSS, React, TypeScript, HTML. Additional preferred skills include Tailwind CSS, Figma. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "JavaScript",
+            "CSS",
+            "React",
+            "TypeScript",
+            "HTML"
+        ],
+        "preferred_skills": [
+            "Tailwind CSS",
+            "Figma"
+        ],
+        "location": "Bengaluru",
+        "work_mode": "On-site",
+        "salary_min": 1100000,
+        "salary_max": 1700000
+    },
+    {
+        "external_id": "SAMPLE-0168",
+        "company": "Northstar Sample Systems 168",
+        "title": "Junior Cloud Developer",
+        "description": "This is a synthetic sample listing for a Junior Cloud Developer role in the Cloud / DevOps domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Linux, AWS, Docker, CI/CD, Git. Additional preferred skills include Kubernetes. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Linux",
+            "AWS",
+            "Docker",
+            "CI/CD",
+            "Git"
+        ],
+        "preferred_skills": [
+            "Kubernetes"
+        ],
+        "location": "Hyderabad",
+        "work_mode": "On-site",
+        "salary_min": 1000000,
+        "salary_max": 1400000
+    },
+    {
+        "external_id": "SAMPLE-0169",
+        "company": "QuantumLeaf Sample Innovations 169",
+        "title": "Software Engineer",
+        "description": "This is a synthetic sample listing for a Software Engineer role in the Software Engineering domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Python, C++, SQL, Data Structures. Additional preferred skills include REST APIs. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Python",
+            "C++",
+            "SQL",
+            "Data Structures"
+        ],
+        "preferred_skills": [
+            "REST APIs"
+        ],
+        "location": "Gurugram",
+        "work_mode": "Hybrid",
+        "salary_min": 1000000,
+        "salary_max": 1400000
+    },
+    {
+        "external_id": "SAMPLE-0170",
+        "company": "QuantumLeaf Sample Innovations 170",
+        "title": "Web Application Developer",
+        "description": "This is a synthetic sample listing for a Web Application Developer role in the Full Stack Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include HTML, CSS, MongoDB. Additional preferred skills include Redis. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "HTML",
+            "CSS",
+            "MongoDB"
+        ],
+        "preferred_skills": [
+            "Redis"
+        ],
+        "location": "Mumbai",
+        "work_mode": "On-site",
+        "salary_min": 900000,
+        "salary_max": 1100000
+    },
+    {
+        "external_id": "SAMPLE-0171",
+        "company": "Pinnacle Sample Digital 171",
+        "title": "Machine Learning Engineer",
+        "description": "This is a synthetic sample listing for a Machine Learning Engineer role in the AI / ML Engineering domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Machine Learning, Python, Pandas, Scikit-learn, NumPy. Additional preferred skills include RAG, PyTorch. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Machine Learning",
+            "Python",
+            "Pandas",
+            "Scikit-learn",
+            "NumPy"
+        ],
+        "preferred_skills": [
+            "RAG",
+            "PyTorch"
+        ],
+        "location": "Delhi NCR",
+        "work_mode": "Remote",
+        "salary_min": 700000,
+        "salary_max": 1200000
+    },
+    {
+        "external_id": "SAMPLE-0172",
+        "company": "CoreStack Sample Systems 172",
+        "title": "Data Engineer",
+        "description": "This is a synthetic sample listing for a Data Engineer role in the Data Engineering / Analytics domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Python, Data Analysis, Pandas, SQL, Excel. Additional preferred skills include Power BI. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Python",
+            "Data Analysis",
+            "Pandas",
+            "SQL",
+            "Excel"
+        ],
+        "preferred_skills": [
+            "Power BI"
+        ],
+        "location": "Bengaluru",
+        "work_mode": "Hybrid",
+        "salary_min": 500000,
+        "salary_max": 700000
+    },
+    {
+        "external_id": "SAMPLE-0173",
+        "company": "Pinnacle Sample Digital 173",
+        "title": "Backend Developer",
+        "description": "This is a synthetic sample listing for a Backend Developer role in the Backend Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Python, SQL, FastAPI. Additional preferred skills include AWS. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Python",
+            "SQL",
+            "FastAPI"
+        ],
+        "preferred_skills": [
+            "AWS"
+        ],
+        "location": "Mumbai",
+        "work_mode": "On-site",
+        "salary_min": 700000,
+        "salary_max": 900000
+    },
+    {
+        "external_id": "SAMPLE-0174",
+        "company": "BrightPath Sample Analytics 174",
+        "title": "React Developer",
+        "description": "This is a synthetic sample listing for a React Developer role in the Frontend Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include TypeScript, HTML, CSS, JavaScript, React. Additional preferred skills include Tailwind CSS, Next.js. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "TypeScript",
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "React"
+        ],
+        "preferred_skills": [
+            "Tailwind CSS",
+            "Next.js"
+        ],
+        "location": "Chennai",
+        "work_mode": "Remote",
+        "salary_min": 1000000,
+        "salary_max": 1400000
+    },
+    {
+        "external_id": "SAMPLE-0175",
+        "company": "BlueOrbit Sample Labs 175",
+        "title": "DevOps Engineer",
+        "description": "This is a synthetic sample listing for a DevOps Engineer role in the Cloud / DevOps domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include AWS, CI/CD, Linux, Docker, Git. Additional preferred skills include Jenkins, Terraform. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "AWS",
+            "CI/CD",
+            "Linux",
+            "Docker",
+            "Git"
+        ],
+        "preferred_skills": [
+            "Jenkins",
+            "Terraform"
+        ],
+        "location": "Chennai",
+        "work_mode": "Hybrid",
+        "salary_min": 1000000,
+        "salary_max": 1300000
+    },
+    {
+        "external_id": "SAMPLE-0176",
+        "company": "NovaBridge Sample Solutions 176",
+        "title": "Software Development Engineer",
+        "description": "This is a synthetic sample listing for a Software Development Engineer role in the Software Engineering domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Java, C++, Data Structures. Additional preferred skills include Docker, Linux. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Java",
+            "C++",
+            "Data Structures"
+        ],
+        "preferred_skills": [
+            "Docker",
+            "Linux"
+        ],
+        "location": "Mumbai",
+        "work_mode": "Hybrid",
+        "salary_min": 1000000,
+        "salary_max": 1600000
+    },
+    {
+        "external_id": "SAMPLE-0177",
+        "company": "CoreStack Sample Systems 177",
+        "title": "Full Stack Engineer",
+        "description": "This is a synthetic sample listing for a Full Stack Engineer role in the Full Stack Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Node.js, HTML, React. Additional preferred skills include Tailwind CSS, TypeScript. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Node.js",
+            "HTML",
+            "React"
+        ],
+        "preferred_skills": [
+            "Tailwind CSS",
+            "TypeScript"
+        ],
+        "location": "Chennai",
+        "work_mode": "Hybrid",
+        "salary_min": 700000,
+        "salary_max": 900000
+    },
+    {
+        "external_id": "SAMPLE-0178",
+        "company": "Vertex Sample Technologies 178",
+        "title": "AI Engineer",
+        "description": "This is a synthetic sample listing for a AI Engineer role in the AI / ML Engineering domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Machine Learning, Scikit-learn, Pandas. Additional preferred skills include LLM. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Machine Learning",
+            "Scikit-learn",
+            "Pandas"
+        ],
+        "preferred_skills": [
+            "LLM"
+        ],
+        "location": "Pune",
+        "work_mode": "Remote",
+        "salary_min": 800000,
+        "salary_max": 1000000
+    },
+    {
+        "external_id": "SAMPLE-0179",
+        "company": "BrightPath Sample Analytics 179",
+        "title": "Junior Data Scientist",
+        "description": "This is a synthetic sample listing for a Junior Data Scientist role in the Data Engineering / Analytics domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Data Analysis, SQL, Excel. Additional preferred skills include Apache Spark. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Data Analysis",
+            "SQL",
+            "Excel"
+        ],
+        "preferred_skills": [
+            "Apache Spark"
+        ],
+        "location": "Gurugram",
+        "work_mode": "Hybrid",
+        "salary_min": 900000,
+        "salary_max": 1300000
+    },
+    {
+        "external_id": "SAMPLE-0180",
+        "company": "QuantumLeaf Sample Innovations 180",
+        "title": "API Developer",
+        "description": "This is a synthetic sample listing for a API Developer role in the Backend Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include PostgreSQL, REST APIs, SQL, FastAPI. Additional preferred skills include Redis, Docker. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "PostgreSQL",
+            "REST APIs",
+            "SQL",
+            "FastAPI"
+        ],
+        "preferred_skills": [
+            "Redis",
+            "Docker"
+        ],
+        "location": "Delhi NCR",
+        "work_mode": "Hybrid",
+        "salary_min": 900000,
+        "salary_max": 1200000
+    },
+    {
+        "external_id": "SAMPLE-0181",
+        "company": "NovaBridge Sample Solutions 181",
+        "title": "Frontend Developer",
+        "description": "This is a synthetic sample listing for a Frontend Developer role in the Frontend Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include JavaScript, TypeScript, React, CSS, HTML. Additional preferred skills include Tailwind CSS, Next.js. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "JavaScript",
+            "TypeScript",
+            "React",
+            "CSS",
+            "HTML"
+        ],
+        "preferred_skills": [
+            "Tailwind CSS",
+            "Next.js"
+        ],
+        "location": "Gurugram",
+        "work_mode": "On-site",
+        "salary_min": 900000,
+        "salary_max": 1200000
+    },
+    {
+        "external_id": "SAMPLE-0182",
+        "company": "BrightPath Sample Analytics 182",
+        "title": "Infrastructure Engineer",
+        "description": "This is a synthetic sample listing for a Infrastructure Engineer role in the Cloud / DevOps domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Git, CI/CD, Docker, AWS, Linux. Additional preferred skills include Jenkins. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Git",
+            "CI/CD",
+            "Docker",
+            "AWS",
+            "Linux"
+        ],
+        "preferred_skills": [
+            "Jenkins"
+        ],
+        "location": "Mumbai",
+        "work_mode": "On-site",
+        "salary_min": 900000,
+        "salary_max": 1200000
+    },
+    {
+        "external_id": "SAMPLE-0183",
+        "company": "NovaBridge Sample Solutions 183",
+        "title": "Software Development Engineer",
+        "description": "This is a synthetic sample listing for a Software Development Engineer role in the Software Engineering domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Git, Python, Data Structures. Additional preferred skills include REST APIs. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Git",
+            "Python",
+            "Data Structures"
+        ],
+        "preferred_skills": [
+            "REST APIs"
+        ],
+        "location": "Gurugram",
+        "work_mode": "Remote",
+        "salary_min": 400000,
+        "salary_max": 600000
+    },
+    {
+        "external_id": "SAMPLE-0184",
+        "company": "BrightPath Sample Analytics 184",
+        "title": "Full Stack Developer",
+        "description": "This is a synthetic sample listing for a Full Stack Developer role in the Full Stack Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include JavaScript, React, CSS, Express, MongoDB. Additional preferred skills include Redis. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "JavaScript",
+            "React",
+            "CSS",
+            "Express",
+            "MongoDB"
+        ],
+        "preferred_skills": [
+            "Redis"
+        ],
+        "location": "Bengaluru",
+        "work_mode": "Remote",
+        "salary_min": 1100000,
+        "salary_max": 1600000
+    },
+    {
+        "external_id": "SAMPLE-0185",
+        "company": "BrightPath Sample Analytics 185",
+        "title": "Applied AI Engineer",
+        "description": "This is a synthetic sample listing for a Applied AI Engineer role in the AI / ML Engineering domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Python, NumPy, Pandas. Additional preferred skills include PyTorch, LLM. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Python",
+            "NumPy",
+            "Pandas"
+        ],
+        "preferred_skills": [
+            "PyTorch",
+            "LLM"
+        ],
+        "location": "Hyderabad",
+        "work_mode": "Remote",
+        "salary_min": 1000000,
+        "salary_max": 1300000
+    },
+    {
+        "external_id": "SAMPLE-0186",
+        "company": "NovaBridge Sample Solutions 186",
+        "title": "Data Engineer",
+        "description": "This is a synthetic sample listing for a Data Engineer role in the Data Engineering / Analytics domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include SQL, Pandas, Data Analysis. Additional preferred skills include Tableau, Power BI. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "SQL",
+            "Pandas",
+            "Data Analysis"
+        ],
+        "preferred_skills": [
+            "Tableau",
+            "Power BI"
+        ],
+        "location": "Noida",
+        "work_mode": "On-site",
+        "salary_min": 900000,
+        "salary_max": 1400000
+    },
+    {
+        "external_id": "SAMPLE-0187",
+        "company": "NextWave Sample Technologies 187",
+        "title": "Python Backend Engineer",
+        "description": "This is a synthetic sample listing for a Python Backend Engineer role in the Backend Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Python, REST APIs, SQL, FastAPI. Additional preferred skills include Docker, AWS. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Python",
+            "REST APIs",
+            "SQL",
+            "FastAPI"
+        ],
+        "preferred_skills": [
+            "Docker",
+            "AWS"
+        ],
+        "location": "Mumbai",
+        "work_mode": "Remote",
+        "salary_min": 400000,
+        "salary_max": 600000
+    },
+    {
+        "external_id": "SAMPLE-0188",
+        "company": "Pinnacle Sample Digital 188",
+        "title": "Frontend Software Engineer",
+        "description": "This is a synthetic sample listing for a Frontend Software Engineer role in the Frontend Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include HTML, React, TypeScript, CSS, JavaScript. Additional preferred skills include Next.js. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "HTML",
+            "React",
+            "TypeScript",
+            "CSS",
+            "JavaScript"
+        ],
+        "preferred_skills": [
+            "Next.js"
+        ],
+        "location": "Bengaluru",
+        "work_mode": "Remote",
+        "salary_min": 1100000,
+        "salary_max": 1500000
+    },
+    {
+        "external_id": "SAMPLE-0189",
+        "company": "CoreStack Sample Systems 189",
+        "title": "Cloud Engineer",
+        "description": "This is a synthetic sample listing for a Cloud Engineer role in the Cloud / DevOps domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Git, Linux, AWS. Additional preferred skills include Jenkins. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Git",
+            "Linux",
+            "AWS"
+        ],
+        "preferred_skills": [
+            "Jenkins"
+        ],
+        "location": "Chennai",
+        "work_mode": "Remote",
+        "salary_min": 1000000,
+        "salary_max": 1200000
+    },
+    {
+        "external_id": "SAMPLE-0190",
+        "company": "NovaBridge Sample Solutions 190",
+        "title": "Junior Software Engineer",
+        "description": "This is a synthetic sample listing for a Junior Software Engineer role in the Software Engineering domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include SQL, Git, C++, Java, Python. Additional preferred skills include REST APIs. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "SQL",
+            "Git",
+            "C++",
+            "Java",
+            "Python"
+        ],
+        "preferred_skills": [
+            "REST APIs"
+        ],
+        "location": "Hyderabad",
+        "work_mode": "Hybrid",
+        "salary_min": 900000,
+        "salary_max": 1100000
+    },
+    {
+        "external_id": "SAMPLE-0191",
+        "company": "BrightPath Sample Analytics 191",
+        "title": "Full Stack Developer",
+        "description": "This is a synthetic sample listing for a Full Stack Developer role in the Full Stack Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include MongoDB, CSS, HTML, Express. Additional preferred skills include TypeScript, Tailwind CSS. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "MongoDB",
+            "CSS",
+            "HTML",
+            "Express"
+        ],
+        "preferred_skills": [
+            "TypeScript",
+            "Tailwind CSS"
+        ],
+        "location": "Pune",
+        "work_mode": "Hybrid",
+        "salary_min": 1100000,
+        "salary_max": 1600000
+    },
+    {
+        "external_id": "SAMPLE-0192",
+        "company": "BlueOrbit Sample Labs 192",
+        "title": "Applied AI Engineer",
+        "description": "This is a synthetic sample listing for a Applied AI Engineer role in the AI / ML Engineering domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Machine Learning, Pandas, Python, Scikit-learn. Additional preferred skills include PyTorch. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Machine Learning",
+            "Pandas",
+            "Python",
+            "Scikit-learn"
+        ],
+        "preferred_skills": [
+            "PyTorch"
+        ],
+        "location": "Mumbai",
+        "work_mode": "Hybrid",
+        "salary_min": 500000,
+        "salary_max": 900000
+    },
+    {
+        "external_id": "SAMPLE-0193",
+        "company": "BlueOrbit Sample Labs 193",
+        "title": "Junior Data Scientist",
+        "description": "This is a synthetic sample listing for a Junior Data Scientist role in the Data Engineering / Analytics domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Pandas, Python, Excel, Data Analysis. Additional preferred skills include Tableau, Apache Spark. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Pandas",
+            "Python",
+            "Excel",
+            "Data Analysis"
+        ],
+        "preferred_skills": [
+            "Tableau",
+            "Apache Spark"
+        ],
+        "location": "Mumbai",
+        "work_mode": "Remote",
+        "salary_min": 800000,
+        "salary_max": 1000000
+    },
+    {
+        "external_id": "SAMPLE-0194",
+        "company": "Northstar Sample Systems 194",
+        "title": "Backend Software Engineer",
+        "description": "This is a synthetic sample listing for a Backend Software Engineer role in the Backend Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include REST APIs, SQL, Python, PostgreSQL. Additional preferred skills include Docker. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "REST APIs",
+            "SQL",
+            "Python",
+            "PostgreSQL"
+        ],
+        "preferred_skills": [
+            "Docker"
+        ],
+        "location": "Delhi NCR",
+        "work_mode": "Hybrid",
+        "salary_min": 500000,
+        "salary_max": 1100000
+    },
+    {
+        "external_id": "SAMPLE-0195",
+        "company": "Pinnacle Sample Digital 195",
+        "title": "UI Engineer",
+        "description": "This is a synthetic sample listing for a UI Engineer role in the Frontend Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include CSS, React, HTML, TypeScript. Additional preferred skills include Next.js. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "CSS",
+            "React",
+            "HTML",
+            "TypeScript"
+        ],
+        "preferred_skills": [
+            "Next.js"
+        ],
+        "location": "Mumbai",
+        "work_mode": "Hybrid",
+        "salary_min": 1000000,
+        "salary_max": 1300000
+    },
+    {
+        "external_id": "SAMPLE-0196",
+        "company": "NovaBridge Sample Solutions 196",
+        "title": "Junior Cloud Developer",
+        "description": "This is a synthetic sample listing for a Junior Cloud Developer role in the Cloud / DevOps domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Docker, Linux, AWS, CI/CD. Additional preferred skills include Terraform, Jenkins. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Docker",
+            "Linux",
+            "AWS",
+            "CI/CD"
+        ],
+        "preferred_skills": [
+            "Terraform",
+            "Jenkins"
+        ],
+        "location": "Delhi NCR",
+        "work_mode": "Hybrid",
+        "salary_min": 1100000,
+        "salary_max": 1300000
+    },
+    {
+        "external_id": "SAMPLE-0197",
+        "company": "NextWave Sample Technologies 197",
+        "title": "Software Development Engineer",
+        "description": "This is a synthetic sample listing for a Software Development Engineer role in the Software Engineering domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Git, Java, SQL, Python, C++. Additional preferred skills include Docker, Linux. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Git",
+            "Java",
+            "SQL",
+            "Python",
+            "C++"
+        ],
+        "preferred_skills": [
+            "Docker",
+            "Linux"
+        ],
+        "location": "Gurugram",
+        "work_mode": "Hybrid",
+        "salary_min": 900000,
+        "salary_max": 1500000
+    },
+    {
+        "external_id": "SAMPLE-0198",
+        "company": "CloudSpring Sample Software 198",
+        "title": "Full Stack Engineer",
+        "description": "This is a synthetic sample listing for a Full Stack Engineer role in the Full Stack Development domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include CSS, HTML, MongoDB, JavaScript. Additional preferred skills include Tailwind CSS, TypeScript. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "CSS",
+            "HTML",
+            "MongoDB",
+            "JavaScript"
+        ],
+        "preferred_skills": [
+            "Tailwind CSS",
+            "TypeScript"
+        ],
+        "location": "Mumbai",
+        "work_mode": "Hybrid",
+        "salary_min": 1100000,
+        "salary_max": 1500000
+    },
+    {
+        "external_id": "SAMPLE-0199",
+        "company": "BrightPath Sample Analytics 199",
+        "title": "Junior AI Developer",
+        "description": "This is a synthetic sample listing for a Junior AI Developer role in the AI / ML Engineering domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Pandas, Machine Learning, Scikit-learn, NumPy, Python. Additional preferred skills include LLM, PyTorch. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Pandas",
+            "Machine Learning",
+            "Scikit-learn",
+            "NumPy",
+            "Python"
+        ],
+        "preferred_skills": [
+            "LLM",
+            "PyTorch"
+        ],
+        "location": "Mumbai",
+        "work_mode": "On-site",
+        "salary_min": 700000,
+        "salary_max": 1300000
+    },
+    {
+        "external_id": "SAMPLE-0200",
+        "company": "BlueOrbit Sample Labs 200",
+        "title": "Data Analyst",
+        "description": "This is a synthetic sample listing for a Data Analyst role in the Data Engineering / Analytics domain. The selected candidate will contribute to software development, technical problem-solving and team projects. Required technical skills include Excel, SQL, Data Analysis, Pandas, Python. Additional preferred skills include Apache Spark, Tableau. Candidates should demonstrate programming fundamentals, problem-solving ability, communication and collaboration.",
+        "required_skills": [
+            "Excel",
+            "SQL",
+            "Data Analysis",
+            "Pandas",
+            "Python"
+        ],
+        "preferred_skills": [
+            "Apache Spark",
+            "Tableau"
+        ],
+        "location": "Pune",
+        "work_mode": "Hybrid",
+        "salary_min": 600000,
+        "salary_max": 1000000
+    }
+]
