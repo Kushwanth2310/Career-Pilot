@@ -272,7 +272,7 @@ Frontend:
 
 ## Author
 
-**Thanmaya Charitha**
+**Kushwanth Reddy**
 
 GitHub: [@Kushwanth2310](https://github.com/Kushwanth2310)
 
